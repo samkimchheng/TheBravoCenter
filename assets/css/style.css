@@ -7,9 +7,16 @@
 }
 
 html {
+    font-size: 16px;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 17px;
+    }
 }
 
 body {
@@ -17,7 +24,12 @@ body {
     top: 0 !important;
     color: #0f172a;
     background-color: #f8fafc;
+    line-height: 1.75;
     overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.38;
 }
 
 /* Google Translate cleanup */
