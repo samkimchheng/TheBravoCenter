@@ -145,6 +145,36 @@
             animation: head-nod 3.4s ease-in-out infinite;
         }
 
+        /* Hero Robot Jump + 360 Spin Showcase */
+        .hero-stage-3d {
+            perspective: 900px;
+        }
+
+        @keyframes hero-jump-spin {
+            0%, 42% {
+                transform: translateY(0px) scale(1, 1) rotateY(0deg);
+            }
+            48% {
+                transform: translateY(6px) scale(1.06, 0.92) rotateY(0deg);
+            }
+            60% {
+                transform: translateY(-28px) scale(0.98, 1.05) rotateY(180deg);
+            }
+            74% {
+                transform: translateY(-22px) scale(1, 1.03) rotateY(360deg);
+            }
+            82% {
+                transform: translateY(4px) scale(1.05, 0.94) rotateY(360deg);
+            }
+            88%, 100% {
+                transform: translateY(0px) scale(1, 1) rotateY(360deg);
+            }
+        }
+        .hero-jump-spin {
+            transform-style: preserve-3d;
+            animation: hero-jump-spin 5s cubic-bezier(0.35, 0.1, 0.25, 1) infinite;
+        }
+
         /* Refined Cyber Frame Glow */
         .neon-border {
             box-shadow:
@@ -488,10 +518,10 @@
                 <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
                 THE BRAVO CENTER • CYBER ARCADE
             </span>
-            <h1 class="text-3xl sm:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 py-1 leading-tight tracking-tight">
+            <h1 class="text-3xl sm:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 pt-3 pb-4 px-2 leading-[1.6] tracking-tight overflow-visible">
                 រ៉ូបូតសង្គ្រោះថាមពល
             </h1>
-            <p class="text-slate-300 text-sm sm:text-base max-w-2xl mt-2 mb-6 leading-relaxed">
+            <p class="text-slate-300 text-xs sm:text-sm xl:text-[15px] w-full max-w-none lg:whitespace-nowrap mt-0 mb-6 leading-relaxed">
                 ជួយរ៉ូបូតរត់គេចពីឧបសគ្គឡាស៊ែរក្រហម ប្រមូលអាគុយថាមពល និងបើកខែលការពារ BRAVO ដើម្បីបំបែកកំណត់ត្រាចម្ងាយឆ្ងាយបំផុត!
             </p>
 
@@ -534,19 +564,19 @@
                     </div>
                 </div>
 
-                <!-- ផ្នែកកណ្តាល៖ រ៉ូបូតពណ៌សឈរយ៉ាងសង្ហា ស្វាគមន៍អ្នកលេង និងបង្ហាញថាមពល -->
+                <!-- ផ្នែកកណ្តាល៖ រ៉ូបូតពណ៌សឈរយ៉ាងសង្ហា ស្វាគមន៍អ្នកលេង បង្វិលខ្លួន និងលោតបង្ហាញថាមពល -->
                 <div class="lg:col-span-4 order-1 lg:order-2 flex justify-center">
-                    <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center">
+                    <div class="hero-stage-3d relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center">
                         <!-- Ambient Backlight -->
                         <div class="absolute inset-6 rounded-full bg-cyan-500/20 blur-3xl animate-pulse pointer-events-none"></div>
 
                         <!-- Floating Greeting Pill -->
-                        <div class="absolute top-1 -right-2 sm:right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-[11px] font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce" style="animation-duration: 3s;">
+                        <div class="absolute top-1 -right-2 sm:right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-xs font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce" style="animation-duration: 3s;">
                             សួស្តី! តោះលេងជាមួយខ្ញុំ ⚡
                         </div>
 
-                        <!-- Full-Body Articulated White Robot SVG -->
-                        <svg class="w-full h-full relative z-10 drop-shadow-[0_14px_26px_rgba(6,182,212,0.35)]" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Full-Body Articulated White Robot SVG (Jump & 360 Spin Showcase) -->
+                        <svg class="hero-jump-spin w-full h-full relative z-10 drop-shadow-[0_14px_26px_rgba(6,182,212,0.35)]" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
                             <defs>
                                 <linearGradient id="whiteArmor" x1="0%" y1="0%" x2="100%" y2="100%">
                                     <stop offset="0%" stop-color="#ffffff" />
