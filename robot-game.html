@@ -3,38 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ហ្គេមរ៉ូបូតសង្គ្រោះថាមពល ៖ Cyber Robot Runner</title>
-    <!-- Tailwind CSS សម្រាប់ UI និងរចនាបថទំនើប -->
+    <title>រ៉ូបូតសង្គ្រោះថាមពល - Cyber Robot Runner | The Bravo Center</title>
+    <meta name="description" content="លេងហ្គេមរ៉ូបូតសង្គ្រោះថាមពល (Cyber Robot Runner) ហ្គេមកម្សាន្ត និងពង្រឹងភាពរហ័សរហួន នៅមជ្ឈមណ្ឌលមិត្តពូកែ។">
+    <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts សម្រាប់អក្សរខ្មែរស្អាតៗ -->
-    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Kantumruy Pro & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
-            font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
-            background: radial-gradient(circle at center, #0b0f19 0%, #020408 100%);
-            /* អនុញ្ញាតឲ្យអូសចុះក្រោមបាន ប៉ុន្តែលាក់របារអូសខាងឆ្វេង-ស្តាំ */
+            font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', sans-serif;
+            background-color: #030712;
+            background-image:
+                radial-gradient(ellipse 80% 50% at 50% -20%, rgba(14, 165, 233, 0.18), transparent),
+                radial-gradient(ellipse 60% 40% at 85% 100%, rgba(99, 102, 241, 0.15), transparent),
+                linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
             overflow-x: hidden;
             overflow-y: auto;
             user-select: none;
             -webkit-tap-highlight-color: transparent;
         }
 
-        /* ចលនាលោតឡូហ្គូបែបពិសេស (Custom Logo Bounce Animation) */
+        /* Custom Logo Float Animation */
         @keyframes logo-bounce {
             0%, 100% {
                 transform: translateY(0) scale(1);
-                filter: drop-shadow(0 10px 15px rgba(6, 182, 212, 0.4));
+                filter: drop-shadow(0 12px 20px rgba(6, 182, 212, 0.35));
             }
             50% {
-                transform: translateY(-12px) scale(1.05);
-                filter: drop-shadow(0 25px 25px rgba(6, 182, 212, 0.7));
+                transform: translateY(-10px) scale(1.03);
+                filter: drop-shadow(0 22px 28px rgba(6, 182, 212, 0.55));
             }
         }
         .logo-bounce {
-            animation: logo-bounce 3.5s ease-in-out infinite;
+            animation: logo-bounce 3.6s ease-in-out infinite;
         }
 
-        /* ចលនាប៉ប្រិចភ្នែករ៉ូបូត (Robot Eye Blink) */
+        @keyframes orbit-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .orbit-ring {
+            animation: orbit-spin 14s linear infinite;
+        }
+
+        /* Robot Eye Blink */
         @keyframes eye-blink {
             0%, 45%, 55%, 100% { transform: scaleY(1); }
             50% { transform: scaleY(0.15); }
@@ -45,7 +60,7 @@
             animation: eye-blink 3s infinite;
         }
 
-        /* ចលនាញាក់បន្ទាត់សំឡេងមាត់រ៉ូបូត (Equalizer Animation) */
+        /* Equalizer Animation */
         @keyframes eq-pulse {
             0%, 100% { transform: scaleY(0.5); }
             50% { transform: scaleY(1.4); }
@@ -60,9 +75,12 @@
         .eq-bar-4 { animation-delay: 0.08s; animation-duration: 0.35s; }
         .eq-bar-5 { animation-delay: 0.18s; animation-duration: 0.45s; }
 
-        /* ពន្លឺ Neon ជុំវិញហ្គេម */
+        /* Refined Cyber Frame Glow */
         .neon-border {
-            box-shadow: 0 0 15px rgba(6, 182, 212, 0.4), inset 0 0 15px rgba(6, 182, 212, 0.2);
+            box-shadow:
+                0 25px 60px -15px rgba(0, 0, 0, 0.7),
+                0 0 0 1px rgba(56, 189, 248, 0.18),
+                0 0 40px -12px rgba(6, 182, 212, 0.25);
         }
 
         body.is-playing {
@@ -377,26 +395,38 @@
     <div class="absolute bottom-10 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-[140px] pointer-events-none"></div>
 
     <!-- ប្រអប់ហ្គេមទាំងមូល -->
-    <main id="game-shell" class="w-full max-w-4xl bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-3xl p-4 md:p-6 shadow-2xl relative z-10 neon-border overflow-hidden">
-        
-        <!-- ប៊ូតុងត្រឡប់ទៅទំព័រដើម -->
-        <div id="back-home-btn" class="absolute top-4 left-4 sm:top-6 sm:left-6 z-20">
-            <a href="index.html" class="flex items-center space-x-2 text-sm font-semibold text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl transition-all border border-white/10 backdrop-blur-md">
-                <span>🏠</span>
-                <span class="hidden sm:inline">ត្រឡប់ទៅទំព័រដើម</span>
+    <main id="game-shell" class="w-full max-w-5xl bg-slate-900/85 backdrop-blur-2xl border border-slate-700/60 rounded-[2rem] p-5 sm:p-8 shadow-2xl relative z-10 neon-border overflow-hidden">
+
+        <!-- របារខាងលើ (Top Action Bar on Start Screen) -->
+        <div id="back-home-btn" class="flex items-center justify-between gap-3 mb-4 relative z-20">
+            <a href="games.html" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-800 px-3.5 py-2 rounded-xl transition-all border border-slate-700/80">
+                <span>←</span>
+                <span>ត្រឡប់ទៅហ្គេម</span>
             </a>
+            <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-400/25 px-3.5 py-2 rounded-xl text-xs sm:text-sm">
+                <span>🏆</span>
+                <span class="text-slate-300 hidden sm:inline">ចម្ងាយឆ្ងាយបំផុត៖</span>
+                <span id="global-high-score" class="text-amber-400 font-extrabold">0 m</span>
+            </div>
         </div>
 
         <!-- ================= ផ្ទាំងចាប់ផ្តើមលេង (Start Screen) ================= -->
-        <section id="start-screen" class="flex flex-col items-center text-center py-6">
-            
-            <!-- ឡូហ្គូរ៉ូបូតមានចលនាដ៏រស់រវើក (Animated Cyber Robot Logo) -->
-            <div class="relative w-36 h-36 mb-6 logo-bounce flex items-center justify-center">
-                <!-- ពន្លឺជះចេញពីក្រោយ (Glow Effect) -->
-                <div class="absolute inset-0 rounded-full bg-cyan-500/30 blur-2xl animate-pulse"></div>
+        <section id="start-screen" class="flex flex-col items-center text-center py-2 sm:py-4">
+
+            <!-- Arcade Badge -->
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-[11px] font-bold uppercase tracking-[0.18em] mb-6">
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+                THE BRAVO CENTER • CYBER ARCADE
+            </span>
+
+            <!-- ឡូហ្គូរ៉ូបូតមានចលនាដ៏រស់រវើក (Animated Cyber Robot Emblem) -->
+            <div class="relative w-36 h-36 sm:w-40 sm:h-40 mb-6 flex items-center justify-center">
+                <!-- Orbital Ring -->
+                <div class="absolute -inset-3 rounded-full border border-dashed border-cyan-400/30 orbit-ring pointer-events-none"></div>
+                <div class="absolute inset-1 rounded-full bg-cyan-500/20 blur-2xl animate-pulse"></div>
                 <!-- SVG រ៉ូបូតមានចលនា -->
-                <div class="w-full h-full relative z-10">
-                    <svg class="w-full h-full drop-shadow-[0_0_15px_rgba(6,182,212,0.6)]" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <div class="w-32 h-32 sm:w-36 sm:h-36 relative z-10 logo-bounce">
+                    <svg class="w-full h-full drop-shadow-[0_0_20px_rgba(6,182,212,0.55)]" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <linearGradient id="metallicGradient" x1="0%" y1="0%" x2="100%" y2="100%">
                                 <stop offset="0%" stop-color="#1e293b" />
@@ -416,7 +446,7 @@
                         <rect x="15" y="42" width="7" height="18" rx="3" fill="#475569" stroke="#0891b2" stroke-width="1" />
                         <rect x="78" y="42" width="7" height="18" rx="3" fill="#475569" stroke="#0891b2" stroke-width="1" />
                         <!-- Head Body -->
-                        <rect x="20" y="22" width="60" height="56" rx="16" fill="url(#metallicGradient)" stroke="#0891b2" stroke-width="3" />
+                        <rect x="20" y="22" width="60" height="56" rx="16" fill="url(#metallicGradient)" stroke="#22d3ee" stroke-width="2.8" />
                         <!-- Face Visor -->
                         <rect x="27" y="34" width="46" height="20" rx="6" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
                         <!-- Glowing Robot Eyes -->
@@ -436,98 +466,105 @@
                     </svg>
                 </div>
             </div>
-            
-            <!-- ចំណងជើងធំ ជៀសវាងបញ្ហាដាច់ជើងអក្សរខ្មែរ -->
-            <h1 class="text-3xl md:text-5xl font-black bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-indigo-400 to-fuchsia-400 pt-2 pb-5 leading-tight">
+
+            <!-- ចំណងជើងធំ -->
+            <h1 class="text-3xl sm:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 py-2 leading-tight tracking-tight">
                 រ៉ូបូតសង្គ្រោះថាមពល
             </h1>
-            
-            <p class="text-slate-300 text-sm md:text-base max-w-md mt-1 mb-8">
-                ជួយរ៉ូបូតសង្គ្រោះថាមពលឲ្យបានឆ្ងាយបំផុត! ជៀសវាងឧបសគ្គឡាស៊ែរក្រហម និងប្រមូលខែលការពារថាមពលពិសេសពីមជ្ឈមណ្ឌល។
+            <p class="text-slate-400 text-sm sm:text-base max-w-xl mt-2 mb-8 leading-relaxed">
+                ជួយរ៉ូបូតរត់គេចពីឧបសគ្គឡាស៊ែរក្រហម ប្រមូលអាគុយថាមពល និងបើកខែលការពារ BRAVO ដើម្បីបំបែកកំណត់ត្រាចម្ងាយឆ្ងាយបំផុត!
             </p>
 
-            <!-- របៀបលេងសង្ខេប -->
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-4 max-w-md w-full mb-8 text-left space-y-2">
-                <h3 class="text-cyan-400 font-bold text-sm">🎮 របៀបបញ្ជា៖</h3>
-                <p class="text-xs text-slate-300">👉 <strong>ចុចលើអេក្រង់</strong> ឬ <strong>ចុច Spacebar</strong> ដើម្បី <span class="text-yellow-400 font-bold">លោត</span></p>
-                <p class="text-xs text-slate-300">👉 <strong>ចុចលោត ២ ដង</strong> ជាប់គ្នា ដើម្បី <span class="text-yellow-400 font-bold">លោតពីរតង់ (Double Jump)</span></p>
-                <p class="text-xs text-slate-300">🔰 ប្រមូលអាគុយ <span class="text-cyan-400 font-bold">⚡ (+10 ពិន្ទុ)</span> និងខែលការពារពីមជ្ឈមណ្ឌល <span class="text-indigo-400 font-bold">🛡️ (អមតៈ 5 វិនាទី)</span></p>
+            <!-- 3-Column Feature & Control Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-2xl w-full mb-8 text-left">
+                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-cyan-500/40 transition-colors">
+                    <div class="w-9 h-9 rounded-xl bg-cyan-500/15 text-cyan-300 flex items-center justify-center text-lg mb-2.5">🎮</div>
+                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">លោត &amp; លោត ២ តង់</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">ចុច <strong class="text-amber-300">Spacebar</strong> ឬ <strong class="text-amber-300">ប៉ះអេក្រង់</strong> ១ ដង ឬ ២ ដងជាប់គ្នា។</p>
+                </div>
+                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-amber-500/40 transition-colors">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-300 flex items-center justify-center text-lg mb-2.5">⚡</div>
+                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">អាគុយថាមពល</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">ប្រមូលអាគុយតាមផ្លូវ ដើម្បីទទួលបាន <strong class="text-cyan-300">+10 ពិន្ទុ</strong> បន្ថែម។</p>
+                </div>
+                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-indigo-500/40 transition-colors">
+                    <div class="w-9 h-9 rounded-xl bg-indigo-500/15 text-indigo-300 flex items-center justify-center text-lg mb-2.5">🛡️</div>
+                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">ខែលការពារ BRAVO</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">ការពាររ៉ូបូត <strong class="text-indigo-300">អមតៈ ៥ វិនាទី</strong> មិនខ្លាចឡាស៊ែរក្រហម។</p>
+                </div>
             </div>
 
             <!-- ប៊ូតុងចាប់ផ្តើម -->
-            <button onclick="startGame()" class="w-full max-w-md py-4 bg-gradient-to-r from-cyan-500 via-indigo-500 to-fuchsia-500 hover:from-cyan-600 hover:to-fuchsia-600 font-bold text-lg rounded-2xl shadow-xl shadow-cyan-500/20 transform hover:-translate-y-1 transition-all duration-300 text-white uppercase tracking-wider">
-                🔌 ភ្ជាប់ចរន្តលេងឥឡូវនេះ
+            <button onclick="startGame()"
+                class="group relative w-full max-w-md py-4 px-8 bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 font-extrabold text-base sm:text-lg rounded-2xl shadow-xl shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:-translate-y-0.5 transition-all duration-200 text-white tracking-wide flex items-center justify-center gap-2.5 overflow-hidden">
+                <span>⚡ ចាប់ផ្តើមបេសកកម្មឥឡូវនេះ</span>
+                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                </svg>
             </button>
 
-            <!-- បង្ហាញពិន្ទុខ្ពស់បំផុត និងព័ត៌មានអ្នកបង្កើត -->
-            <div class="mt-8 text-slate-400 text-sm flex flex-col items-center space-y-4">
-                <div class="flex items-center space-x-2">
-                    <span>🏆 ចម្ងាយឆ្ងាយបំផុត៖</span>
-                    <span id="global-high-score" class="text-yellow-400 font-bold text-base">0 m</span>
-                </div>
-                <!-- ផ្លាកសញ្ញាអ្នកបង្កើតហ្គេម សំ គឹមឆេង -->
-                <div class="px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-slate-300 flex items-center space-x-1.5 shadow-inner">
-                    <span>⚙️ បង្កើតហ្គេមដោយ៖</span>
-                    <span class="inline-block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-indigo-400 to-fuchsia-400 font-bold pb-1">សំ គឹមឆេង</span>
-                </div>
+            <!-- ផ្លាកសញ្ញាអ្នកបង្កើតហ្គេម -->
+            <div class="mt-7 px-4 py-1.5 rounded-full bg-slate-800/70 border border-slate-700/70 text-xs text-slate-400 inline-flex items-center gap-1.5">
+                <span>⚙️ បង្កើតហ្គេមដោយ លោកគ្រូ</span>
+                <span class="text-cyan-300 font-bold">សំ គឹមឆេង</span>
             </div>
         </section>
 
         <!-- ================= ផ្ទាំងលេងហ្គេម (Game Screen) ================= -->
         <section id="game-screen" class="hidden relative flex flex-col items-center">
-            <!-- របារព័ត៌មានខាងលើ -->
-            <div id="game-hud" class="w-full flex flex-wrap items-center justify-between mb-4 bg-white/5 p-3 rounded-2xl border border-white/10">
+            <!-- របារព័ត៌មានខាងលើ (Esports Telemetry HUD) -->
+            <div id="game-hud" class="w-full flex flex-wrap items-center justify-between mb-4 bg-slate-950/75 backdrop-blur-md p-3 sm:px-4 rounded-2xl border border-slate-700/70 shadow-lg">
                 <div id="stats-panel" class="flex items-center space-x-4">
                     <div class="stat-card flex flex-col">
-                        <span class="stat-label text-[10px] text-slate-400 uppercase tracking-widest">ចម្ងាយរត់</span>
-                        <span id="distance-display" class="stat-value text-xl font-bold text-cyan-400">0 m</span>
+                        <span class="stat-label text-[10px] font-bold text-slate-400 uppercase tracking-widest">ចម្ងាយរត់</span>
+                        <span id="distance-display" class="stat-value text-xl font-extrabold text-cyan-400 tabular-nums">0 m</span>
                     </div>
-                    <div class="stat-card flex flex-col border-l border-white/10 pl-4">
-                        <span class="stat-label text-[10px] text-slate-400 uppercase tracking-widest">ពិន្ទុថាមពល</span>
-                        <span id="score-display" class="stat-value text-xl font-bold text-yellow-400">0</span>
+                    <div class="stat-card flex flex-col border-l border-slate-700/80 pl-4">
+                        <span class="stat-label text-[10px] font-bold text-slate-400 uppercase tracking-widest">ពិន្ទុថាមពល</span>
+                        <span id="score-display" class="stat-value text-xl font-extrabold text-amber-400 tabular-nums">0</span>
                     </div>
                 </div>
 
                 <!-- ស្ថានភាពខែលការពារពិសេស -->
-                <div id="shield-status" class="hidden px-3 py-1 rounded-full bg-indigo-500/30 border border-indigo-400/50 text-xs font-bold text-indigo-300 animate-pulse flex items-center space-x-1">
-                    <span>🛡️</span> <span>កំពុងបើកខែលការពារ BRAVO</span>
+                <div id="shield-status" class="hidden px-3.5 py-1.5 rounded-full bg-indigo-500/25 border border-indigo-400/50 text-xs font-bold text-indigo-200 animate-pulse flex items-center gap-1.5 shadow-sm shadow-indigo-500/30">
+                    <span>🛡️</span> <span>ខែលការពារ BRAVO កំពុងសកម្ម</span>
                 </div>
 
                 <div id="game-controls" class="flex items-center space-x-2">
-                    <button onclick="toggleSound()" id="sound-btn" class="bg-white/5 hover:bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center border border-white/10 transition-all">
+                    <button onclick="toggleSound()" id="sound-btn" aria-label="បើក ឬបិទសំឡេង" class="bg-slate-800/90 hover:bg-slate-700 w-9 h-9 rounded-xl flex items-center justify-center border border-slate-700 transition-all">
                         <span id="sound-icon">🔊</span>
                     </button>
-                    <button onclick="backToMenu()" class="bg-slate-800 hover:bg-slate-700 text-xs font-semibold px-3 py-2 rounded-xl border border-slate-700 transition-all">
+                    <button onclick="backToMenu()" class="bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 hover:text-rose-200 text-xs font-bold px-3.5 py-2 rounded-xl border border-rose-500/30 transition-all">
                         🛑 ឈប់លេង
                     </button>
                 </div>
             </div>
 
             <!-- កន្លែងបង្ហាញគំនូរជីវចលហ្គេម (Main Canvas) -->
-            <div id="canvas-shell" class="relative w-full overflow-hidden rounded-2xl border border-white/10 bg-slate-950">
-                <canvas id="game-canvas" class="w-full h-auto max-h-[55vh] block"></canvas>
+            <div id="canvas-shell" class="relative w-full overflow-hidden rounded-2xl border border-cyan-500/25 bg-slate-950 shadow-2xl">
+                <canvas id="game-canvas" class="w-full h-auto max-h-[58vh] block"></canvas>
             </div>
-            
-            <p class="text-xs text-slate-400 mt-3 italic">សូមចុចលើប្រអប់ហ្គេម ឬចុច Spacebar ដើម្បីឲ្យរ៉ូបូតលោតគេចពីឧបសគ្គ!</p>
+
+            <p class="text-xs text-slate-400 mt-3">💡 ចុចលើផ្ទាំងហ្គេម ឬចុច <kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-200 font-bold">Space</kbd> ដើម្បីលោត (ចុច ២ ដងសម្រាប់ Double Jump)</p>
         </section>
 
     </main>
 
     <!-- ផ្ទាំងបង្ហាញចំនួនអ្នកចូលទស្សនាវេបសាយ -->
-    <div id="visitor-counter" class="mt-4 flex justify-center items-center gap-3 min-h-[40px] relative z-10">
-        <span class="text-sm font-medium tracking-wide text-gray-300">ចំនួនអ្នកចូលទស្សនា៖</span>
+    <div id="visitor-counter" class="mt-5 flex justify-center items-center gap-3 min-h-[40px] relative z-10">
+        <span class="text-xs font-medium tracking-wide text-slate-400">ចំនួនអ្នកចូលទស្សនា៖</span>
         <img src="https://hits.sh/thebravocenter.com.svg?style=for-the-badge&label=%20&color=2563eb" alt="Visitor Counter"
-            class="h-7 shadow-sm rounded">
+            class="h-6 shadow-sm rounded">
     </div>
 
     <!-- ================= ផ្ទាំងលេងចាញ់/ហ្គេមចប់ (Game Over Modal) ================= -->
     <div id="gameover-modal" class="fixed inset-0 bg-slate-950/85 backdrop-blur-md flex items-center justify-center z-50 opacity-0 pointer-events-none transition-all duration-500 p-4">
-        <div class="bg-gradient-to-b from-slate-900 to-slate-950 border border-cyan-500/40 rounded-3xl p-8 max-w-md w-full text-center shadow-2xl relative transform scale-90 transition-all duration-500 max-h-[90vh] overflow-y-auto" id="gameover-card">
-            
-            <!-- ឡូហ្គោលោតៗនៅផ្ទាំងចាញ់ (Sad Robot Overcast) -->
-            <div class="relative mx-auto mb-3 w-28 h-28 flex items-center justify-center">
-                <div class="absolute inset-0 rounded-full bg-rose-500/40 blur-xl animate-pulse"></div>
-                <!-- SVG រ៉ូបូតចាញ់ហ្គេម -->
+        <div class="bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-700/80 rounded-3xl p-7 sm:p-8 max-w-md w-full text-center shadow-2xl relative transform scale-90 transition-all duration-500 max-h-[90vh] overflow-y-auto" id="gameover-card">
+            <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-rose-500 via-fuchsia-500 to-indigo-500 rounded-t-3xl"></div>
+
+            <!-- ឡូហ្គោលោតៗនៅផ្ទាំងចាញ់ (Sad Robot) -->
+            <div class="relative mx-auto mb-3 w-24 h-24 flex items-center justify-center">
+                <div class="absolute inset-0 rounded-full bg-rose-500/35 blur-xl animate-pulse"></div>
                 <div class="w-full h-full relative z-10">
                     <svg class="w-full h-full drop-shadow-[0_0_15px_rgba(244,63,94,0.6)]" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <defs>
@@ -541,21 +578,15 @@
                                 <stop offset="100%" stop-color="#be123c" />
                             </linearGradient>
                         </defs>
-                        <!-- Antenna -->
                         <rect x="47" y="10" width="6" height="15" fill="#475569" rx="1" />
                         <circle cx="50" cy="8" r="5" fill="#f43f5e" class="animate-ping origin-center" style="animation-duration: 1.2s;" />
                         <circle cx="50" cy="8" r="4" fill="#fb7185" />
-                        <!-- Ears -->
                         <rect x="15" y="42" width="7" height="18" rx="3" fill="#475569" stroke="#f43f5e" stroke-width="1" />
                         <rect x="78" y="42" width="7" height="18" rx="3" fill="#475569" stroke="#f43f5e" stroke-width="1" />
-                        <!-- Head Body -->
                         <rect x="20" y="22" width="60" height="56" rx="16" fill="url(#metallicGradient2)" stroke="#f43f5e" stroke-width="3" />
-                        <!-- Face Visor -->
                         <rect x="27" y="34" width="46" height="20" rx="6" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
-                        <!-- Glowing Robot Eyes (Sad expression for Game Over) -->
                         <path d="M 31,46 Q 38,40 38,46" stroke="url(#neonRose)" stroke-width="3" fill="none" stroke-linecap="round" />
                         <path d="M 69,46 Q 62,40 62,46" stroke="url(#neonRose)" stroke-width="3" fill="none" stroke-linecap="round" />
-                        <!-- Mouth/Sad Audio Equalizer -->
                         <g stroke="#f43f5e" stroke-width="2" stroke-linecap="round">
                             <line x1="38" y1="64" x2="38" y2="66" class="eq-bar" />
                             <line x1="44" y1="62" x2="44" y2="68" class="eq-bar eq-bar-2" />
@@ -563,47 +594,45 @@
                             <line x1="56" y1="62" x2="56" y2="68" class="eq-bar eq-bar-4" />
                             <line x1="62" y1="64" x2="62" y2="66" class="eq-bar eq-bar-5" />
                         </g>
-                        <!-- Detail lines/screws -->
                         <circle cx="26" cy="28" r="1.5" fill="#64748b" />
                         <circle cx="74" cy="28" r="1.5" fill="#64748b" />
                     </svg>
                 </div>
             </div>
 
-            <h2 id="gameover-title" class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-rose-400 via-fuchsia-500 to-indigo-400 pt-1 pb-3 leading-tight uppercase tracking-wider">
+            <h2 id="gameover-title" class="text-2xl sm:text-3xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-rose-400 via-fuchsia-400 to-indigo-400 pt-1 pb-2 leading-tight">
                 រ៉ូបូតអស់ថាមពល!
             </h2>
-            <p class="text-slate-300 text-sm mb-6">អ្នកបានខិតខំប្រឹងប្រែងអស់ពីសមត្ថភាពហើយ!</p>
+            <p class="text-slate-400 text-xs sm:text-sm mb-6">អ្នកបានខិតខំប្រឹងប្រែងអស់ពីសមត្ថភាពហើយ!</p>
 
             <!-- ស្ថិតិការរត់ -->
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-4 mb-6 space-y-3 text-left">
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 mb-6 space-y-3 text-left">
                 <div class="flex justify-between items-center">
                     <span class="text-slate-400 text-sm">🏃‍♂️ ចម្ងាយរត់បាន៖</span>
-                    <span id="modal-distance" class="font-bold text-cyan-400">0 m</span>
+                    <span id="modal-distance" class="font-extrabold text-cyan-400 tabular-nums">0 m</span>
                 </div>
-                <div class="flex justify-between items-center border-t border-white/5 pt-2">
+                <div class="flex justify-between items-center border-t border-slate-800 pt-2.5">
                     <span class="text-slate-400 text-sm">⚡ ពិន្ទុថាមពល៖</span>
-                    <span id="modal-score" class="font-bold text-yellow-400">0</span>
+                    <span id="modal-score" class="font-extrabold text-amber-400 tabular-nums">0</span>
                 </div>
-                <div class="flex justify-between items-center border-t border-white/5 pt-2">
+                <div class="flex justify-between items-center border-t border-slate-800 pt-2.5">
                     <span class="text-slate-400 text-sm">🏆 កំណត់ត្រាចម្ងាយចាស់៖</span>
-                    <span id="modal-highscore" class="font-bold text-slate-300">0 m</span>
+                    <span id="modal-highscore" class="font-extrabold text-slate-200 tabular-nums">0 m</span>
                 </div>
             </div>
 
             <!-- ប៊ូតុងបញ្ជា -->
             <div class="grid grid-cols-2 gap-3 mb-4">
-                <button onclick="closeGameOverModal(); backToMenu();" class="py-3 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition-all border border-slate-700">
-                    🏠 ទំព័រដើម
+                <button onclick="closeGameOverModal(); backToMenu();" class="py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm rounded-xl transition-all border border-slate-700">
+                    🏠 ម៉ឺនុយដើម
                 </button>
-                <button onclick="closeGameOverModal(); startGame();" class="py-3 bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-600 hover:to-indigo-700 text-white font-semibold rounded-xl shadow-lg shadow-cyan-500/20 transition-all">
+                <button onclick="closeGameOverModal(); startGame();" class="py-3 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-sm rounded-xl shadow-lg shadow-cyan-500/20 transition-all">
                     🔄 លេងម្តងទៀត
                 </button>
             </div>
 
-            <!-- ឈ្មោះអ្នកបង្កើតនៅលើផ្ទាំងចាញ់ -->
-            <p class="text-slate-500 text-[11px] mt-4 uppercase tracking-widest">
-                រចនាហ្គេមដោយ៖ <span class="text-cyan-400 font-bold">សំ គឹមឆេង</span>
+            <p class="text-slate-500 text-[11px] mt-3 uppercase tracking-widest">
+                រចនាហ្គេមដោយ លោកគ្រូ <span class="text-cyan-400 font-bold">សំ គឹមឆេង</span>
             </p>
         </div>
     </div>
