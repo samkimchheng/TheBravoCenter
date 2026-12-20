@@ -1,5 +1,121 @@
-@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --brand-primary: #1d4ed8;
+    --brand-secondary: #0f172a;
+    --brand-accent: #10b981;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
 
 body {
-    font-family: 'Battambang', cursive;
+    font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    top: 0 !important;
+    color: #0f172a;
+    background-color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Google Translate cleanup */
+.skiptranslate iframe,
+#goog-gt-tt,
+.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-te-gadget {
+    font-family: 'Kantumruy Pro', sans-serif !important;
+    font-size: 0 !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    font-family: 'Kantumruy Pro', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 0.75rem !important;
+    padding: 0.4rem 0.75rem !important;
+    cursor: pointer !important;
+    outline: none !important;
+    transition: all 0.2s ease !important;
+}
+
+.goog-te-gadget .goog-te-combo:hover {
+    border-color: #3b82f6 !important;
+}
+
+.goog-te-gadget > span {
+    display: none !important;
+}
+
+/* Bilingual brand name toggle */
+html[class*="translated-"] .text-km {
+    display: none !important;
+}
+
+html[class*="translated-"] .text-en {
+    display: inline !important;
+}
+
+.text-en {
+    display: none;
+}
+
+/* Text Shine Animation */
+@keyframes text-shine {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.animate-text-shine {
+    background-size: 200% auto;
+    animation: text-shine 4s linear infinite;
+}
+
+/* Subtle floating animation */
+@keyframes float-slow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.animate-float-slow {
+    animation: float-slow 4s ease-in-out infinite;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Selection styling */
+::selection {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+/* Glass card utility */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 }

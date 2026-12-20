@@ -4,207 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ចំណាប់អារម្មណ៍សិស្ស - មជ្ឈមណ្ឌលមិត្តពូកែ</title>
+    <title>ចំណាប់អារម្មណ៍សិស្ស - មជ្ឈមណ្ឌលមិត្តពូកែ | The Bravo Center</title>
+    <meta name="description" content="ទស្សនាវីដេអូចំណាប់អារម្មណ៍របស់សិស្សានុសិស្សដែលបានបញ្ចប់ការសិក្សានៅមជ្ឈមណ្ឌលមិត្តពូកែ។">
+    <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* លាក់ផ្ទាំង Google Translate ខាងលើ និងការពារមិនឱ្យជាន់ Navbar */
-        body {
-            top: 0 !important;
-        }
-
-        .skiptranslate iframe {
-            display: none !important;
-        }
-
-        #goog-gt-tt {
-            display: none !important;
-        }
-
-        /* ប្តូរពាក្យ មជ្ឈមណ្ឌលមិត្តពូកែ ទៅជា TheBravoCenter ពេលបកប្រែ */
-        html[class*="translated-"] .text-km {
-            display: none !important;
-        }
-
-        html[class*="translated-"] .text-en {
-            display: inline !important;
-        }
-
-        .text-en {
-            display: none;
-        }
-    </style>
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
 
-    <!-- Navigation Bar Component (រត់ដោយ JavaScript) -->
+    <!-- Navigation Bar -->
     <div id="navbar-container"></div>
 
-    <section id="testimonials"
-        class="pt-32 pb-20 bg-gradient-to-b from-blue-50/50 to-white min-h-screen relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center mb-16">
-                <span
-                    class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2 block">វីដេអូបទសម្ភាសន៍</span>
-                <h2
-                    class="text-3xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-800 to-blue-500 mb-4 py-2 leading-normal">
-                    ចំណាប់អារម្មណ៍សិស្ស</h2>
-                <p class="text-gray-600 mb-4">
-                    ទស្សនាវីដេអូចំណាប់អារម្មណ៍របស់សិស្សានុសិស្សដែលបានបញ្ចប់ការសិក្សានៅមជ្ឈមណ្ឌលយើងខ្ញុំ</p>
-                <div class="w-24 h-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto rounded-full"></div>
-            </div>
+    <!-- Page Header -->
+    <section class="pt-32 pb-14 bg-gradient-to-b from-blue-50/80 via-white to-slate-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/70 text-blue-700 text-xs font-bold uppercase tracking-wider mb-4">
+                វីដេអូបទសម្ភាសន៍ • Testimonials
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">ចំណាប់អារម្មណ៍សិស្ស</h1>
+            <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">
+                ទស្សនាវីដេអូចែករំលែកបទពិសោធន៍របស់សិស្សានុសិស្សដែលបានបញ្ចប់ការសិក្សានៅមជ្ឈមណ្ឌលយើងខ្ញុំ។
+            </p>
+        </div>
+    </section>
 
+    <section id="testimonials" class="py-16 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Video Card 1 -->
-                <div
-                    class="bg-white rounded-[2rem] shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 overflow-hidden border border-gray-100 group flex flex-col h-full">
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 group flex flex-col h-full">
                     <div class="relative overflow-hidden cursor-pointer h-56 shrink-0">
-                        <!-- Background Image -->
                         <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop"
-                            alt="Thumbnail"
-                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-
-                        <!-- Overlay -->
-                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/30 to-transparent">
-                        </div>
-
-                        <!-- Play Button -->
+                            alt="Thumbnail" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent"></div>
                         <div class="absolute inset-0 flex items-center justify-center">
-                            <div
-                                class="w-16 h-16 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-blue-600 transition-colors duration-300 shadow-[0_0_20px_rgba(0,0,0,0.3)] group-hover:shadow-blue-500/50">
-                                <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M8 5v14l11-7z" />
-                                </svg>
+                            <div class="w-15 h-15 p-4 bg-white/25 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-blue-600 transition-colors duration-300 shadow-lg">
+                                <svg class="w-7 h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
                             </div>
                         </div>
-
-                        <!-- Duration -->
-                        <div
-                            class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">
-                            04:15
-                        </div>
+                        <div class="absolute bottom-3.5 right-3.5 bg-slate-900/75 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">04:15</div>
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div class="flex items-center gap-2 mb-3">
-                            <span
-                                class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full ring-1 ring-blue-100">រចនាវែបសាយ</span>
-                            <span class="text-xs font-medium text-gray-400">មុននេះ ១ សប្តាហ៍</span>
+                            <span class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">រចនាវែបសាយ</span>
+                            <span class="text-xs font-medium text-slate-400">មុននេះ ១ សប្តាហ៍</span>
                         </div>
-                        <h3
-                            class="text-xl font-bold text-gray-800 mb-2 group-hover:text-blue-600 transition-colors line-clamp-2">
-                            បទសម្ភាសន៍សិស្សឆ្នើមជំនាន់ទី ៣</h3>
-                        <p class="text-gray-600 text-sm line-clamp-2 mb-6 flex-grow">
-                            ចែករំលែកបទពិសោធន៍ពីការសិក្សាពីចំណុចសូន្យ
-                            រហូតដល់អាចបង្កើតវែបសាយផ្ទាល់ខ្លួនបានយ៉ាងស្ទាត់ជំនាញ។</p>
-
-                        <!-- Student Info -->
-                        <div class="flex items-center gap-3 pt-4 border-t border-gray-100 mt-auto">
-                            <div
-                                class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold overflow-hidden ring-2 ring-white shadow-md">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1374&auto=format&fit=crop"
-                                    alt="Student" class="w-full h-full object-cover">
-                            </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">បទសម្ភាសន៍សិស្សឆ្នើមជំនាន់ទី ៣</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                            ចែករំលែកបទពិសោធន៍ពីការសិក្សាពីចំណុចសូន្យ រហូតដល់អាចបង្កើតវែបសាយផ្ទាល់ខ្លួនបានយ៉ាងស្ទាត់ជំនាញ។
+                        </p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1374&auto=format&fit=crop"
+                                alt="សិស្ស សុវណ្ណ" class="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100">
                             <div>
-                                <p class="text-sm font-bold text-gray-800 notranslate">សិស្ស សុវណ្ណ</p>
-                                <p class="text-xs font-medium text-gray-500">អ្នកអភិវឌ្ឍន៍វែបសាយ</p>
+                                <p class="text-sm font-bold text-slate-900 notranslate">សិស្ស សុវណ្ណ</p>
+                                <p class="text-xs font-medium text-slate-500">អ្នកអភិវឌ្ឍន៍វែបសាយ</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Video Card 2 -->
-                <div
-                    class="bg-white rounded-[2rem] shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 overflow-hidden border border-gray-100 group flex flex-col h-full">
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 group flex flex-col h-full">
                     <div class="relative overflow-hidden cursor-pointer h-56 shrink-0">
                         <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=1469&auto=format&fit=crop"
-                            alt="Thumbnail"
-                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/30 to-transparent">
-                        </div>
+                            alt="Thumbnail" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent"></div>
                         <div class="absolute inset-0 flex items-center justify-center">
-                            <div
-                                class="w-16 h-16 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-green-600 transition-colors duration-300 shadow-[0_0_20px_rgba(0,0,0,0.3)] group-hover:shadow-green-500/50">
-                                <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M8 5v14l11-7z" />
-                                </svg>
+                            <div class="w-15 h-15 p-4 bg-white/25 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-emerald-600 transition-colors duration-300 shadow-lg">
+                                <svg class="w-7 h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
                             </div>
                         </div>
-                        <div
-                            class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">
-                            06:20
-                        </div>
+                        <div class="absolute bottom-3.5 right-3.5 bg-slate-900/75 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">06:20</div>
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div class="flex items-center gap-2 mb-3">
-                            <span
-                                class="text-xs font-bold text-green-700 bg-green-50 px-3 py-1 rounded-full ring-1 ring-green-100">រដ្ឋបាលកុំព្យូទ័រ</span>
-                            <span class="text-xs font-medium text-gray-400">មុននេះ ២ សប្តាហ៍</span>
+                            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">រដ្ឋបាលកុំព្យូទ័រ</span>
+                            <span class="text-xs font-medium text-slate-400">មុននេះ ២ សប្តាហ៍</span>
                         </div>
-                        <h3
-                            class="text-xl font-bold text-gray-800 mb-2 group-hover:text-green-600 transition-colors line-clamp-2">
-                            ការអនុវត្តផ្ទាល់នៅកន្លែងធ្វើការ</h3>
-                        <p class="text-gray-600 text-sm line-clamp-2 mb-6 flex-grow">
-                            សិស្សានុសិស្សប្រាប់ពីអត្ថប្រយោជន៍នៃការចេះប្រើប្រាស់ Advanced Excel
-                            ក្នុងការដោះស្រាយការងារប្រចាំថ្ងៃ។</p>
-
-                        <div class="flex items-center gap-3 pt-4 border-t border-gray-100 mt-auto">
-                            <div
-                                class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold overflow-hidden ring-2 ring-white shadow-md">
-                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1364&auto=format&fit=crop"
-                                    alt="Student" class="w-full h-full object-cover">
-                            </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-emerald-600 transition-colors">ការអនុវត្តផ្ទាល់នៅកន្លែងធ្វើការ</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                            សិស្សានុសិស្សប្រាប់ពីអត្ថប្រយោជន៍នៃការចេះប្រើប្រាស់ Advanced Excel ក្នុងការដោះស្រាយការងារប្រចាំថ្ងៃ។
+                        </p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1364&auto=format&fit=crop"
+                                alt="សិស្ស មករា" class="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100">
                             <div>
-                                <p class="text-sm font-bold text-gray-800 notranslate">សិស្ស មករា</p>
-                                <p class="text-xs font-medium text-gray-500">បុគ្គលិករដ្ឋបាល</p>
+                                <p class="text-sm font-bold text-slate-900 notranslate">សិស្ស មករា</p>
+                                <p class="text-xs font-medium text-slate-500">បុគ្គលិករដ្ឋបាល</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Video Card 3 -->
-                <div
-                    class="bg-white rounded-[2rem] shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 overflow-hidden border border-gray-100 group flex flex-col h-full">
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 group flex flex-col h-full">
                     <div class="relative overflow-hidden cursor-pointer h-56 shrink-0">
                         <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=1471&auto=format&fit=crop"
-                            alt="Thumbnail"
-                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/30 to-transparent">
-                        </div>
+                            alt="Thumbnail" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent"></div>
                         <div class="absolute inset-0 flex items-center justify-center">
-                            <div
-                                class="w-16 h-16 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-purple-600 transition-colors duration-300 shadow-[0_0_20px_rgba(0,0,0,0.3)] group-hover:shadow-purple-500/50">
-                                <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M8 5v14l11-7z" />
-                                </svg>
+                            <div class="w-15 h-15 p-4 bg-white/25 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-purple-600 transition-colors duration-300 shadow-lg">
+                                <svg class="w-7 h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
                             </div>
                         </div>
-                        <div
-                            class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">
-                            03:45
-                        </div>
+                        <div class="absolute bottom-3.5 right-3.5 bg-slate-900/75 backdrop-blur-md text-white text-xs font-bold px-2.5 py-1 rounded-lg">03:45</div>
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div class="flex items-center gap-2 mb-3">
-                            <span
-                                class="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full ring-1 ring-purple-100">រចនាក្រាហ្វិក</span>
-                            <span class="text-xs font-medium text-gray-400">មុននេះ ១ ខែ</span>
+                            <span class="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full">រចនាក្រាហ្វិក</span>
+                            <span class="text-xs font-medium text-slate-400">មុននេះ ១ ខែ</span>
                         </div>
-                        <h3
-                            class="text-xl font-bold text-gray-800 mb-2 group-hover:text-purple-600 transition-colors line-clamp-2">
-                            ជោគជ័យលើការងារ Design</h3>
-                        <p class="text-gray-600 text-sm line-clamp-2 mb-6 flex-grow">ពីអ្នកមិនធ្លាប់ចេះសោះ
-                            ក្លាយជាអ្នករចនាក្រាហ្វិកដែលអាចរកចំណូលបន្ថែមពីការងារ Freelance។</p>
-
-                        <div class="flex items-center gap-3 pt-4 border-t border-gray-100 mt-auto">
-                            <div
-                                class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold overflow-hidden ring-2 ring-white shadow-md">
-                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1522&auto=format&fit=crop"
-                                    alt="Student" class="w-full h-full object-cover">
-                            </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-purple-600 transition-colors">ជោគជ័យលើការងារ Design</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                            ពីអ្នកមិនធ្លាប់ចេះសោះ ក្លាយជាអ្នករចនាក្រាហ្វិកដែលអាចរកចំណូលបន្ថែមពីការងារ Freelance។
+                        </p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1522&auto=format&fit=crop"
+                                alt="សិស្ស ពិសី" class="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100">
                             <div>
-                                <p class="text-sm font-bold text-gray-800 notranslate">សិស្ស ពិសី</p>
-                                <p class="text-xs font-medium text-gray-500">Freelance Designer</p>
+                                <p class="text-sm font-bold text-slate-900 notranslate">សិស្ស ពិសី</p>
+                                <p class="text-xs font-medium text-slate-500">Freelance Designer</p>
                             </div>
                         </div>
                     </div>
@@ -213,35 +134,22 @@
         </div>
     </section>
 
-    <footer class="bg-gray-800 text-white text-center py-4">
-        <p>&copy; <span id="year"></span> <span class="text-km">មជ្ឈមណ្ឌលមិត្តពូកែ</span><span
-                class="text-en notranslate">TheBravoCenter</span>. រក្សាសិទ្ធិគ្រប់យ៉ាង.</p>
-        <p class="mt-2 text-sm text-gray-300">បង្កើតគេហទំព័រដោយ លោកគ្រូ <strong class="text-white notranslate">សំ
-                គឹមឆេង</strong></p>
-    <!-- ផ្ទាំងបង្ហាញចំនួនអ្នកចូលទស្សនាវេបសាយ -->
-    <div class="mt-4 flex justify-center items-center gap-3 min-h-[40px]">
-        <span class="text-sm font-medium tracking-wide text-gray-300">ចំនួនអ្នកចូលទស្សនា៖</span>
-        <img src="https://hits.sh/thebravocenter.com.svg?style=for-the-badge&label=%20&color=2563eb" alt="Visitor Counter"
-            class="h-7 shadow-sm rounded">
-    </div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-    </footer>
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
 
     <!-- Google Translate Widget -->
     <div id="google_translate_element"
-        class="fixed bottom-4 left-4 z-50 bg-white/90 backdrop-blur-sm p-2 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all">
+        class="fixed bottom-4 left-4 z-50 bg-white/95 backdrop-blur-md p-1.5 rounded-xl shadow-lg border border-slate-200/80 hover:shadow-xl transition-all">
     </div>
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({ pageLanguage: 'km', includedLanguages: 'km,en' }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript"
-        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
-
-    <!-- បញ្ចូល Navbar Component JS -->
     <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/footer.js"></script>
 </body>
 
 </html>

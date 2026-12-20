@@ -4,116 +4,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>សកម្មភាព - មជ្ឈមណ្ឌលមិត្តពូកែ</title>
+    <title>សកម្មភាព - មជ្ឈមណ្ឌលមិត្តពូកែ | The Bravo Center</title>
+    <meta name="description" content="ទស្សនាគំរូវិញ្ញាបនបត្រ និងសកម្មភាពសិក្សាជាក់ស្តែងរបស់សិស្សានុសិស្សនៅមជ្ឈមណ្ឌលមិត្តពូកែ។">
+    <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* លាក់ផ្ទាំង Google Translate ខាងលើ និងការពារមិនឱ្យជាន់ Navbar */
-        body {
-            top: 0 !important;
-        }
-
-        .skiptranslate iframe {
-            display: none !important;
-        }
-
-        #goog-gt-tt {
-            display: none !important;
-        }
-
-        /* ប្តូរពាក្យ មជ្ឈមណ្ឌលមិត្តពូកែ ទៅជា TheBravoCenter ពេលបកប្រែ */
-        html[class*="translated-"] .text-km {
-            display: none !important;
-        }
-
-        html[class*="translated-"] .text-en {
-            display: inline !important;
-        }
-
-        .text-en {
-            display: none;
-        }
-    </style>
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
 
-    <!-- Navigation Bar Component (រត់ដោយ JavaScript) -->
+    <!-- Navigation Bar -->
     <div id="navbar-container"></div>
 
-    <section id="features" class="pt-24 pb-12 bg-white min-h-screen">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">ហេតុអ្វីគួរសិក្សាជាមួយយើង?</h2>
+    <!-- Page Header -->
+    <section class="pt-32 pb-14 bg-gradient-to-b from-blue-50/80 via-white to-slate-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/70 text-blue-700 text-xs font-bold uppercase tracking-wider mb-4">
+                សកម្មភាព និងគុណភាព • Highlights
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">ហេតុអ្វីគួរសិក្សាជាមួយយើង?</h1>
+            <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">
+                បរិយាកាសសិក្សាទំនើប ការអនុវត្តជាក់ស្តែងលើកុំព្យូទ័រ និងវិញ្ញាបនបត្របញ្ជាក់ការសិក្សាដែលមានការទទួលស្គាល់។
+            </p>
+        </div>
+    </section>
 
-            <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
-                <div>
-                    <h3 class="text-2xl font-bold text-blue-800 mb-4">វិញ្ញាបនបត្រកុំព្យូទ័រគម្រូ</h3>
-                    <p class="text-gray-600 mb-4">សិស្សនឹងទទួលបានវិញ្ញាបនបត្របញ្ជាក់ការសិក្សាដែលមានការទទួលស្គាល់
-                        ក្រោយពេលបញ្ចប់ការសិក្សាដោយជោគជ័យ ដែលជួយបង្កើនទំនុកចិត្តក្នុងការស្វែងរកការងារ។</p>
+    <section id="features" class="py-16 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+            <!-- Certificate Showcase -->
+            <div class="grid lg:grid-cols-12 gap-10 items-center bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-sm">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-block text-xs font-bold text-emerald-700 bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-100">វិញ្ញាបនបត្រផ្លូវការ</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">វិញ្ញាបនបត្រកុំព្យូទ័រគម្រូ</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        សិស្សនឹងទទួលបានវិញ្ញាបនបត្របញ្ជាក់ការសិក្សាដែលមានការទទួលស្គាល់ ក្រោយពេលបញ្ចប់ការសិក្សាដោយជោគជ័យ ដែលជួយបង្កើនទំនុកចិត្ត និងឱកាសក្នុងការស្វែងរកការងារ។
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
+                        <li class="flex items-center gap-2.5"><span class="text-emerald-600 font-bold">✓</span> ទទួលស្គាល់ដោយអាជ្ញាធរអប់រំត្រឹមត្រូវ</li>
+                        <li class="flex items-center gap-2.5"><span class="text-emerald-600 font-bold">✓</span> បញ្ជាក់ជំនាញច្បាស់លាស់សម្រាប់ដាក់ពាក្យការងារ</li>
+                    </ul>
                 </div>
-                <div
-                    class="relative p-3 bg-white rounded-3xl shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-100">
-                    <img src="assets/images/action15.jpg" alt="គំរូវិញ្ញាបនបត្រ"
-                        class="rounded-2xl w-full h-auto object-cover border border-gray-50">
+                <div class="lg:col-span-7">
+                    <div class="p-3 bg-slate-50 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200/70">
+                        <img src="assets/images/action15.jpg" alt="គំរូវិញ្ញាបនបត្រ"
+                            class="rounded-2xl w-full h-auto object-cover">
+                    </div>
                 </div>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-12 items-center flex-row-reverse">
-                <div class="md:order-2">
-                    <h3 class="text-2xl font-bold text-blue-800 mb-4">សកម្មភាពជាក់ស្តែងសិស្សកំពុងរៀនផ្ទាល់</h3>
-                    <p class="text-gray-600 mb-4">បន្ទប់រៀនបំពាក់ដោយកុំព្យូទ័រទំនើបៗ និងមានផាសុកភាព។
-                        សិស្សានុសិស្សមានឱកាសអនុវត្តផ្ទាល់លើម៉ាស៊ីនពិតៗ ក្រោមការណែនាំពីលោកគ្រូ អ្នកគ្រូផ្ទាល់។</p>
-                </div>
-                <div class="grid grid-cols-2 gap-4 md:order-1">
-                    <div
-                        class="col-span-2 p-2.5 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-300 border border-gray-100">
+            <!-- Classroom Activities -->
+            <div class="grid lg:grid-cols-12 gap-10 items-center bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-sm">
+                <div class="lg:col-span-7 lg:order-1 grid grid-cols-2 gap-4">
+                    <div class="col-span-2 p-2 bg-slate-50 rounded-2xl border border-slate-200/70 overflow-hidden group">
                         <img src="assets/images/action2.jpg" alt="សកម្មភាពសិស្ស ១"
-                            class="rounded-xl w-full h-56 sm:h-64 object-cover border border-gray-50">
+                            class="rounded-xl w-full h-60 sm:h-72 object-cover group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
-                    <div
-                        class="p-2 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-300 border border-gray-100">
+                    <div class="p-2 bg-slate-50 rounded-2xl border border-slate-200/70 overflow-hidden group">
                         <img src="assets/images/action3.jpg" alt="សកម្មភាពសិស្ស ២"
-                            class="rounded-xl w-full h-40 object-cover border border-gray-50">
+                            class="rounded-xl w-full h-44 object-cover group-hover:scale-[1.03] transition-transform duration-500">
                     </div>
-                    <div
-                        class="p-2 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-300 border border-gray-100">
+                    <div class="p-2 bg-slate-50 rounded-2xl border border-slate-200/70 overflow-hidden group">
                         <img src="assets/images/action4.jpg" alt="សកម្មភាពសិស្ស ៣"
-                            class="rounded-xl w-full h-40 object-cover border border-gray-50">
+                            class="rounded-xl w-full h-44 object-cover group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 lg:order-2 space-y-5">
+                    <span class="inline-block text-xs font-bold text-blue-700 bg-blue-50 px-3.5 py-1.5 rounded-full border border-blue-100">អនុវត្តផ្ទាល់ ១០០%</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">សកម្មភាពជាក់ស្តែងសិស្សកំពុងរៀនផ្ទាល់</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        បន្ទប់រៀនបំពាក់ដោយកុំព្យូទ័រទំនើបៗ និងមានផាសុកភាព។ សិស្សានុសិស្សមានឱកាសអនុវត្តផ្ទាល់លើម៉ាស៊ីនពិតៗ ក្រោមការណែនាំយ៉ាងយកចិត្តទុកដាក់ពីលោកគ្រូ អ្នកគ្រូផ្ទាល់។
+                    </p>
+                    <div class="pt-2">
+                        <a href="online-register.html"
+                            class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-xl font-bold text-sm hover:bg-blue-700 transition-colors shadow-sm">
+                            <span>ចុះឈ្មោះចូលរៀនឥឡូវនេះ</span>
+                            <span>→</span>
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="bg-gray-800 text-white text-center py-4">
-        <p>&copy; <span id="year"></span> <span class="text-km">មជ្ឈមណ្ឌលមិត្តពូកែ</span><span
-                class="text-en notranslate">TheBravoCenter</span>. រក្សាសិទ្ធិគ្រប់យ៉ាង.</p>
-        <p class="mt-2 text-sm text-gray-300">បង្កើតគេហទំព័រដោយ លោកគ្រូ <strong class="text-white notranslate">សំ
-                គឹមឆេង</strong></p>
-    <!-- ផ្ទាំងបង្ហាញចំនួនអ្នកចូលទស្សនាវេបសាយ -->
-    <div class="mt-4 flex justify-center items-center gap-3 min-h-[40px]">
-        <span class="text-sm font-medium tracking-wide text-gray-300">ចំនួនអ្នកចូលទស្សនា៖</span>
-        <img src="https://hits.sh/thebravocenter.com.svg?style=for-the-badge&label=%20&color=2563eb" alt="Visitor Counter"
-            class="h-7 shadow-sm rounded">
-    </div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-    </footer>
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
 
     <!-- Google Translate Widget -->
     <div id="google_translate_element"
-        class="fixed bottom-4 left-4 z-50 bg-white/90 backdrop-blur-sm p-2 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all">
+        class="fixed bottom-4 left-4 z-50 bg-white/95 backdrop-blur-md p-1.5 rounded-xl shadow-lg border border-slate-200/80 hover:shadow-xl transition-all">
     </div>
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({ pageLanguage: 'km', includedLanguages: 'km,en' }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript"
-        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
-
-    <!-- បញ្ចូល Navbar Component JS -->
     <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/footer.js"></script>
 </body>
 
 </html>

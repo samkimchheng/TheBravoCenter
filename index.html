@@ -4,228 +4,321 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>មជ្ឈមណ្ឌលមិត្តពូកែ</title>
-    <!-- ប្រើប្រាស់ Tailwind CSS សម្រាប់ការរចនា -->
+    <title>មជ្ឈមណ្ឌលមិត្តពូកែ - The Bravo Center | បណ្តុះបណ្តាលជំនាញកុំព្យូទ័រ</title>
+    <meta name="description" content="មជ្ឈមណ្ឌលមិត្តពូកែ (The Bravo Center) ស្ថាប័នបណ្តុះបណ្តាលជំនាញកុំព្យូទ័រ និងបច្ចេកវិទ្យាប្រកបដោយគុណភាព និងស្តង់ដារ តាំងពីឆ្នាំ ២០១៤។">
+    <meta property="og:title" content="មជ្ឈមណ្ឌលមិត្តពូកែ - The Bravo Center">
+    <meta property="og:description" content="បណ្តុះបណ្តាលជំនាញកុំព្យូទ័រ រដ្ឋបាល គណនេយ្យ រចនាក្រាហ្វិក និងសរសេរកម្មវិធី ប្រកបដោយគុណភាពខ្ពស់។">
+    <meta property="og:image" content="assets/images/a.jpg">
+    <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
+
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- ភ្ជាប់ទៅកាន់ File CSS ខាងក្រៅ -->
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* លាក់ផ្ទាំង Google Translate ខាងលើ និងការពារមិនឱ្យជាន់ Navbar */
-        body {
-            top: 0 !important;
-        }
-
-        .skiptranslate iframe {
-            display: none !important;
-        }
-
-        #goog-gt-tt {
-            display: none !important;
-        }
-
-        /* ប្តូរពាក្យ មជ្ឈមណ្ឌលមិត្តពូកែ ទៅជា TheBravoCenter ពេលបកប្រែ */
-        html[class*="translated-"] .text-km {
-            display: none !important;
-        }
-
-        html[class*="translated-"] .text-en {
-            display: inline !important;
-        }
-
-        .text-en {
-            display: none;
-        }
-
-
-        /* ចលនាពន្លឺរត់កាត់អក្សរ (Text Shine) សម្រាប់ឈ្មោះមជ្ឈមណ្ឌល */
-        @keyframes text-shine {
-            0% {
-                background-position: 0% 50%;
-            }
-
-            100% {
-                background-position: 200% 50%;
-            }
-        }
-
-        .animate-text-shine {
-            background-size: 200% auto;
-            animation: text-shine 3s linear infinite;
-        }
-    </style>
 </head>
 
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
 
-    <!-- Navigation Bar Component (រត់ដោយ JavaScript) -->
+    <!-- Navigation Bar -->
     <div id="navbar-container"></div>
 
-    <!-- ទំព័រដើម (Home Page / Hero Section) -->
-    <section id="home"
-        class="pt-32 pb-20 relative overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-cyan-50 min-h-[90vh] flex items-center">
-        <!-- Abstract Shape Backgrounds -->
-        <div
-            class="absolute -top-24 -left-24 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-50">
-        </div>
-        <div
-            class="absolute top-1/4 -right-24 w-96 h-96 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-50">
-        </div>
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-20 lg:pt-36 lg:pb-28 relative overflow-hidden bg-gradient-to-b from-blue-50/70 via-white to-slate-50">
+        <!-- Subtle Background Glows -->
+        <div class="absolute -top-32 -left-32 w-[500px] h-[500px] bg-blue-200/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-20 -right-32 w-[450px] h-[450px] bg-indigo-200/40 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <!-- Text Content -->
-                <div class="text-center lg:text-left">
-                    <div class="flex flex-col sm:flex-row flex-wrap gap-4 justify-center lg:justify-start">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-7">
+                    <!-- Trust Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs sm:text-sm font-bold shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span>ទទួលស្គាល់ជាផ្លូវការតាំងពីឆ្នាំ ២០១៤</span>
+                    </div>
+
+                    <!-- Headline -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-slate-900 leading-[1.25] tracking-tight">
+                        កសាងអនាគតឌីជីថលរបស់អ្នក ជាមួយ
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-700 via-indigo-600 to-cyan-600 animate-text-shine">
+                            <span class="text-km">មជ្ឈមណ្ឌលមិត្តពូកែ</span>
+                            <span class="text-en notranslate">TheBravoCenter</span>
+                        </span>
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        បណ្តុះបណ្តាលជំនាញកុំព្យូទ័រ រដ្ឋបាល គណនេយ្យ រចនាក្រាហ្វិក និងភាសាសរសេរកម្មវិធី ដោយផ្តោតលើការអនុវត្តជាក់ស្តែង ១០០% ដើម្បីឆ្លើយតបនឹងទីផ្សារការងារសម័យទំនើប។
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 justify-center lg:justify-start pt-1">
                         <a href="online-register.html"
-                            class="bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-lg font-bold px-8 py-4 rounded-full shadow-lg shadow-emerald-500/30 hover:shadow-xl hover:shadow-emerald-500/50 hover:-translate-y-1 transition-all duration-300 ring-2 ring-white/50 relative overflow-hidden group flex items-center justify-center gap-2">
-                            <span class="relative z-10">ចុះឈ្មោះអនឡាញ</span>
-                            <svg class="w-5 h-5 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z">
-                                </path>
+                            class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-base font-bold px-7 py-4 rounded-2xl shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40 hover:-translate-y-0.5 transition-all duration-200 group">
+                            <span>ចុះឈ្មោះអនឡាញ</span>
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
                             </svg>
-                            <div
-                                class="absolute inset-0 h-full w-full bg-white/20 group-hover:translate-x-full -translate-x-full transition-transform duration-700 ease-out skew-x-12">
-                            </div>
                         </a>
                         <a href="courses.html"
-                            class="bg-white text-blue-700 border border-blue-200 text-lg font-bold px-8 py-4 rounded-full shadow-md hover:shadow-xl hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 hover:text-white hover:border-transparent hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group">
+                            class="inline-flex items-center justify-center gap-2 bg-white text-slate-800 border border-slate-200 text-base font-bold px-7 py-4 rounded-2xl shadow-sm hover:border-blue-300 hover:text-blue-700 hover:bg-blue-50/50 hover:-translate-y-0.5 transition-all duration-200">
                             <span>ស្វែងយល់ពីវគ្គសិក្សា</span>
-                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                            </svg>
                         </a>
                         <a href="games.html"
-                            class="bg-gradient-to-r from-purple-500 to-pink-500 text-white text-lg font-bold px-8 py-4 rounded-full shadow-md hover:shadow-xl hover:from-purple-600 hover:to-pink-600 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group">
-                            <span>IQ TEST with Games</span>
-                            <svg class="w-6 h-6 group-hover:rotate-12 transition-transform" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                            </svg>
+                            class="inline-flex items-center justify-center gap-2 bg-slate-900 text-white text-base font-bold px-6 py-4 rounded-2xl shadow-sm hover:bg-indigo-600 hover:-translate-y-0.5 transition-all duration-200">
+                            <span>🎮 IQ Games</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-slate-900">10+</div>
+                            <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">ឆ្នាំបទពិសោធន៍</div>
+                        </div>
+                        <div class="border-l border-slate-200 pl-4">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-blue-700">100%</div>
+                            <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">អនុវត្តផ្ទាល់</div>
+                        </div>
+                        <div class="border-l border-slate-200 pl-4">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-600">ផ្លូវការ</div>
+                            <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">វិញ្ញាបនបត្រ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Slideshow Showcase -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-xl lg:max-w-none">
+                        <!-- Decorative Backdrop -->
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-blue-600/20 via-indigo-500/15 to-cyan-400/20 rounded-[2.25rem] blur-xl"></div>
+
+                        <!-- Main Image Frame -->
+                        <div class="relative z-10 w-full h-[360px] sm:h-[440px] lg:h-[480px] rounded-[2rem] overflow-hidden shadow-2xl shadow-slate-900/15 border-4 border-white bg-slate-900">
+                            <img src="assets/images/action.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ១"
+                                class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100">
+                            <img src="assets/images/action2.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ២"
+                                class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+                            <img src="assets/images/action3.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ៣"
+                                class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+                            <img src="assets/images/action4.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ៤"
+                                class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+
+                            <!-- Subtle Bottom Gradient & Slide Indicators -->
+                            <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-slate-950/60 to-transparent pointer-events-none"></div>
+                            <div class="absolute bottom-4 left-6 z-20 flex items-center gap-2" id="slide-dots">
+                                <span class="slide-dot w-6 h-2 rounded-full bg-white transition-all duration-300"></span>
+                                <span class="slide-dot w-2 h-2 rounded-full bg-white/50 transition-all duration-300"></span>
+                                <span class="slide-dot w-2 h-2 rounded-full bg-white/50 transition-all duration-300"></span>
+                                <span class="slide-dot w-2 h-2 rounded-full bg-white/50 transition-all duration-300"></span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Promotion Card -->
+                        <div class="hidden sm:flex absolute -bottom-6 -right-3 lg:-right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl shadow-slate-900/10 border border-slate-100 z-20 items-center gap-3.5 animate-float-slow">
+                            <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-semibold">ចុះឈ្មោះថ្ងៃនេះ</p>
+                                <p class="text-sm font-extrabold text-slate-900">ទទួលបានតម្លៃពិសេស</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">គុណភាព និងស្តង់ដារ</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">ហេតុអ្វីគួរជ្រើសរើសមជ្ឈមណ្ឌលមិត្តពូកែ?</h2>
+                <p class="text-slate-600 text-base">យើងផ្តោតលើគុណភាពអប់រំ ការអនុវត្តជាក់ស្តែង និងការគាំទ្រសិស្សានុសិស្សរហូតដល់ចេះស្ទាត់ជំនាញ។</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-2xl mb-5">👨‍🏫</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">គ្រូបង្រៀនមានបទពិសោធន៍</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">បង្រៀនដោយលោកគ្រូ អ្នកគ្រូដែលមានវិជ្ជាជីវៈ និងបទពិសោធន៍ផ្ទាល់ជាង ១០ ឆ្នាំ។</p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-5">💻</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">អនុវត្តផ្ទាល់លើម៉ាស៊ីន</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">បន្ទប់រៀនបំពាក់ដោយកុំព្យូទ័រទំនើប និងមានផាសុកភាព សិស្សម្នាក់ប្រើម៉ាស៊ីនមួយ។</p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl mb-5">📜</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">វិញ្ញាបនបត្រទទួលស្គាល់</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">ផ្តល់ជូនវិញ្ញាបនបត្របញ្ជាក់ការសិក្សាផ្លូវការ ជួយបង្កើនឱកាសការងារខ្ពស់។</p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/70 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-5">🌐</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">សិក្សាផ្ទាល់ និងអនឡាញ</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">មានជម្រើសម៉ោងសិក្សាបត់បែន ទាំងថ្នាក់រៀនផ្ទាល់ និងថ្នាក់រៀនអនឡាញតម្លៃសមរម្យ។</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Preview -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div>
+                    <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">កម្មវិធីសិក្សា</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">វគ្គសិក្សាពេញនិយម</h2>
+                </div>
+                <a href="courses.html" class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-800 transition-colors text-sm sm:text-base">
+                    <span>មើលវគ្គសិក្សាទាំងអស់</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <span class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full w-fit mb-4">មូលដ្ឋានគ្រឹះ</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">រដ្ឋបាលកុំព្យូទ័រ</h3>
+                    <p class="text-sm text-slate-500 mb-5 flex-grow">Word, Excel, PowerPoint សម្រាប់ការងារការិយាល័យ និងរដ្ឋបាលទូទៅ។</p>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-extrabold text-slate-900">$25 <span class="text-xs font-normal text-slate-400">/ វគ្គ</span></span>
+                        <a href="online-register.html" class="text-sm font-bold text-blue-600 hover:text-blue-800">ចុះឈ្មោះ →</a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <span class="text-xs font-bold text-orange-700 bg-orange-50 px-3 py-1 rounded-full w-fit mb-4">កម្រិតខ្ពស់</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">រដ្ឋបាលកម្រិតខ្ពស់</h3>
+                    <p class="text-sm text-slate-500 mb-5 flex-grow">Advance Word, Advance Excel និងការប្រើប្រាស់ VBA Code។</p>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-extrabold text-slate-900">$40 <span class="text-xs font-normal text-slate-400">/ វគ្គ</span></span>
+                        <a href="online-register.html" class="text-sm font-bold text-blue-600 hover:text-blue-800">ចុះឈ្មោះ →</a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <span class="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full w-fit mb-4">ច្នៃប្រឌិត</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">រចនាក្រាហ្វិក</h3>
+                    <p class="text-sm text-slate-500 mb-5 flex-grow">Photoshop & Illustrator ឌីហ្សាញឡូហ្គោ បដា និងខិត្តប័ណ្ណវិជ្ជាជីវៈ។</p>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-extrabold text-slate-900">$50 <span class="text-xs font-normal text-slate-400">/ វគ្គ</span></span>
+                        <a href="online-register.html" class="text-sm font-bold text-blue-600 hover:text-blue-800">ចុះឈ្មោះ →</a>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full w-fit mb-4">បច្ចេកវិទ្យា</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">រចនាវែបសាយ</h3>
+                    <p class="text-sm text-slate-500 mb-5 flex-grow">HTML, CSS, JavaScript សរសេរកូដបង្កើតវែបសាយពីកម្រិតដំបូងដល់ខ្ពស់។</p>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-extrabold text-slate-900">$120 <span class="text-xs font-normal text-slate-400">/ វគ្គ</span></span>
+                        <a href="online-register.html" class="text-sm font-bold text-blue-600 hover:text-blue-800">ចុះឈ្មោះ →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Learning Hub (Quiz + IQ Games) -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-6">
+                <!-- Quiz CTA Card -->
+                <div class="lg:col-span-7 bg-gradient-to-br from-blue-700 via-indigo-700 to-slate-900 rounded-3xl p-8 sm:p-10 text-white relative overflow-hidden shadow-xl flex flex-col justify-between">
+                    <div class="absolute -right-16 -top-16 w-64 h-64 bg-cyan-400/20 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="relative z-10">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 bg-white/15 backdrop-blur-sm border border-white/20 rounded-full text-xs font-bold mb-5">
+                            💡 ប្រព័ន្ធធ្វើតេស្តសមត្ថភាពឥតគិតថ្លៃ
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">តេស្តសមត្ថភាពកុំព្យូទ័រ (៥០ សំណួរ)</h2>
+                        <p class="text-blue-100 text-sm sm:text-base leading-relaxed mb-8 max-w-xl">
+                            សាកល្បងចំណេះដឹងកុំព្យូទ័ររបស់អ្នក ដើម្បីវាយតម្លៃកម្រិតសមត្ថភាព និងទទួលបានការណែនាំវគ្គសិក្សាដែលសាកសមបំផុត។
+                        </p>
+                    </div>
+                    <div class="relative z-10">
+                        <a href="quiz.html"
+                            class="inline-flex items-center gap-2.5 bg-white text-blue-800 px-7 py-3.5 rounded-2xl font-bold text-sm sm:text-base shadow-lg hover:bg-blue-50 hover:-translate-y-0.5 transition-all">
+                            <span>ចូលទៅឆ្លើយសំណួរឥឡូវនេះ</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </a>
                     </div>
                 </div>
-                <!-- Image Container -->
-                <div class="relative mt-10 lg:mt-0 px-4">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-tr from-blue-300 to-indigo-200 rounded-[2rem] transform rotate-3 scale-105 shadow-xl">
-                    </div>
-                    <div
-                        class="absolute inset-0 bg-gradient-to-tr from-white to-gray-50 rounded-[2rem] transform -rotate-2 scale-105 opacity-50">
-                    </div>
-                    <div
-                        class="relative z-10 w-full h-[400px] md:h-[500px] rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white/80">
-                        <img src="assets/images/action.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ១"
-                            class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100">
-                        <img src="assets/images/action2.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ២"
-                            class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-                        <img src="assets/images/action3.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ៣"
-                            class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-                        <img src="assets/images/action4.jpg" alt="សកម្មភាពបន្ទប់សិក្សា ៤"
-                            class="slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-                    </div>
-                </div>
 
-                <!-- Floating Badge -->
-                <div
-                    class="absolute -bottom-6 right-6 bg-white p-4 rounded-2xl shadow-xl z-20 flex items-center gap-4 animate-bounce">
-                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
-                            </path>
-                        </svg>
+                <!-- IQ Games Card -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 to-purple-950 rounded-3xl p-8 sm:p-10 text-white relative overflow-hidden shadow-xl flex flex-col justify-between">
+                    <div class="absolute -left-12 -bottom-12 w-56 h-56 bg-pink-500/20 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="relative z-10">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 bg-white/15 backdrop-blur-sm border border-white/20 rounded-full text-xs font-bold mb-5">
+                            🎮 កម្សាន្ត និងពង្រឹងប្រាជ្ញា
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">IQ Test with Games</h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+                            ហ្វឹកហាត់ការចងចាំ ការគិតបែបឡូជីខល និងកម្សាន្តជាមួយហ្គេមអប់រំរបស់មជ្ឈមណ្ឌល។
+                        </p>
                     </div>
-                    <div>
-                        <p class="text-sm text-gray-500 font-medium">ចុះឈ្មោះថ្ងៃនេះ</p>
-                        <p class="font-bold text-gray-800">បញ្ចុះតម្លៃពិសេស</p>
+                    <div class="relative z-10">
+                        <a href="games.html"
+                            class="inline-flex items-center gap-2.5 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-7 py-3.5 rounded-2xl font-bold text-sm sm:text-base shadow-lg hover:shadow-pink-500/30 hover:-translate-y-0.5 transition-all">
+                            <span>ចូលលេងហ្គេម</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
                     </div>
-                </div>
-            </div>
-        </div>
-        </div>
-    </section>
-
-    <!-- ផ្ទាំងផ្សព្វផ្សាយ តេស្តសមត្ថភាព (Quiz CTA) -->
-    <section class="py-12 bg-gradient-to-b from-cyan-50/50 to-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div
-                class="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-3xl shadow-2xl p-8 md:p-12 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-8 transform hover:-translate-y-1 transition-transform duration-300">
-                <div class="flex-1 text-white">
-                    <div
-                        class="inline-block px-4 py-1 bg-white/20 rounded-full mb-4 text-sm font-bold backdrop-blur-sm border border-white/20">
-                        💡 ថ្មី! ប្រព័ន្ធធ្វើតេស្តសមត្ថភាព
-                    </div>
-                    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">តេស្តសមត្ថភាពកុំព្យូទ័រ</h2>
-                    <p class="text-blue-100 text-lg mb-0 max-w-2xl">
-                        សាកល្បងចំណេះដឹងរបស់អ្នកជាមួយនឹង សំណួរពហុជ្រើសរើស (៥០ សំណួរ)
-                        ដើម្បីវាយតម្លៃសមត្ថភាព និងទទួលបានការណែនាំវគ្គសិក្សាដែលសាកសមសម្រាប់អ្នក។
-                    </p>
-                </div>
-                <div class="flex-shrink-0">
-                    <a href="quiz.html"
-                        class="inline-flex items-center justify-center gap-3 bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl hover:bg-gray-50 hover:-translate-y-1 transition-all duration-300 group">
-                        <span>ចូលទៅឆ្លើយសំណួរ</span>
-                        <svg class="w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none"
-                            stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                        </svg>
-                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white text-center py-4">
-        <p>&copy; <span id="year"></span> <span class="text-km">មជ្ឈមណ្ឌលមិត្តពូកែ</span><span
-                class="text-en notranslate">TheBravoCenter</span>. រក្សាសិទ្ធិគ្រប់យ៉ាង.</p>
-        <p class="mt-2 text-sm text-gray-300">បង្កើតគេហទំព័រដោយ លោកគ្រូ <strong class="text-white notranslate">សំ
-                គឹមឆេង</strong></p>
-        <!-- ផ្ទាំងបង្ហាញចំនួនអ្នកចូលទស្សនាវេបសាយ -->
-        <div class="mt-4 flex justify-center items-center gap-3 min-h-[40px]">
-            <span class="text-sm font-medium tracking-wide text-gray-300">ចំនួនអ្នកចូលទស្សនា៖</span>
-            <img src="https://hits.sh/thebravocenter.com.svg?style=for-the-badge&label=%20&color=2563eb"
-                alt="Visitor Counter" class="h-7 shadow-sm rounded">
-        </div>
-        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-    </footer>
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
 
     <!-- Google Translate Widget -->
     <div id="google_translate_element"
-        class="fixed bottom-4 left-4 z-50 bg-white/90 backdrop-blur-sm p-2 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all">
+        class="fixed bottom-4 left-4 z-50 bg-white/95 backdrop-blur-md p-1.5 rounded-xl shadow-lg border border-slate-200/80 hover:shadow-xl transition-all">
     </div>
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({ pageLanguage: 'km', includedLanguages: 'km,en' }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript"
-        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <script>
-        // កូដសម្រាប់ដំណើរការ Slideshow
+        // Slideshow with indicators
         const slides = document.querySelectorAll('.slide-img');
+        const dots = document.querySelectorAll('.slide-dot');
         let currentSlide = 0;
 
         if (slides.length > 0) {
             setInterval(() => {
                 slides[currentSlide].classList.replace('opacity-100', 'opacity-0');
+                if (dots[currentSlide]) {
+                    dots[currentSlide].classList.remove('w-6', 'bg-white');
+                    dots[currentSlide].classList.add('w-2', 'bg-white/50');
+                }
                 currentSlide = (currentSlide + 1) % slides.length;
                 slides[currentSlide].classList.replace('opacity-0', 'opacity-100');
-            }, 3000); // ប្តូររូបភាពរៀងរាល់ ៣ វិនាទីម្តង
+                if (dots[currentSlide]) {
+                    dots[currentSlide].classList.remove('w-2', 'bg-white/50');
+                    dots[currentSlide].classList.add('w-6', 'bg-white');
+                }
+            }, 3500);
         }
     </script>
 
-    <!-- បញ្ចូល Navbar Component JS -->
+    <!-- Shared Components -->
     <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/footer.js"></script>
 </body>
 
 </html>

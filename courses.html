@@ -4,192 +4,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>វគ្គសិក្សា - មជ្ឈមណ្ឌលមិត្តពូកែ</title>
+    <title>វគ្គសិក្សា - មជ្ឈមណ្ឌលមិត្តពូកែ | The Bravo Center</title>
+    <meta name="description" content="ស្វែងយល់អំពីវគ្គសិក្សាកុំព្យូទ័រ រដ្ឋបាល រចនាក្រាហ្វិក និងរចនាវែបសាយ នៅមជ្ឈមណ្ឌលមិត្តពូកែ។">
+    <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* លាក់ផ្ទាំង Google Translate ខាងលើ និងការពារមិនឱ្យជាន់ Navbar */
-        body {
-            top: 0 !important;
-        }
-
-        .skiptranslate iframe {
-            display: none !important;
-        }
-
-        #goog-gt-tt {
-            display: none !important;
-        }
-
-        /* ប្តូរពាក្យ មជ្ឈមណ្ឌលមិត្តពូកែ ទៅជា TheBravoCenter ពេលបកប្រែ */
-        html[class*="translated-"] .text-km {
-            display: none !important;
-        }
-
-        html[class*="translated-"] .text-en {
-            display: inline !important;
-        }
-
-        .text-en {
-            display: none;
-        }
-    </style>
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
 
-    <!-- Navigation Bar Component (រត់ដោយ JavaScript) -->
+    <!-- Navigation Bar -->
     <div id="navbar-container"></div>
 
-    <section id="courses" class="pt-24 pb-12 bg-blue-50 min-h-screen">
+    <!-- Page Header -->
+    <section class="pt-32 pb-14 bg-gradient-to-b from-blue-50/80 via-white to-slate-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/70 text-blue-700 text-xs font-bold uppercase tracking-wider mb-4">
+                កម្មវិធីសិក្សាស្តង់ដារ • Our Courses
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">វគ្គសិក្សារបស់យើង</h1>
+            <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">
+                ជ្រើសរើសវគ្គសិក្សាដែលសាកសមនឹងគោលដៅអាជីពរបស់អ្នក រៀនអនុវត្តផ្ទាល់ និងទទួលបានវិញ្ញាបនបត្របញ្ជាក់ការសិក្សា។
+            </p>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section id="courses" class="py-16 flex-grow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">វគ្គសិក្សារបស់យើង</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8">
-                <div
-                    class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col h-full">
-                    <div class="h-2 bg-gradient-to-r from-blue-400 to-blue-600"></div>
-                    <div class="p-8 flex flex-col flex-grow">
-                        <div
-                            class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-blue-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                                </path>
-                            </svg>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-7">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-blue-500 to-indigo-600"></div>
+                    <div class="p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-13 h-13 p-3 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">ពេញនិយម</span>
                         </div>
-                        <h3 class="text-xl xl:text-2xl font-bold text-gray-800 mb-2 truncate" title="រដ្ឋបាលកុំព្យូទ័រ">
-                            រដ្ឋបាលកុំព្យូទ័រ</h3>
-                        <p class="text-sm text-blue-600 font-bold mb-4 bg-blue-50 inline-block px-3 py-1 rounded-full">
-                            Word, Excel, PowerPoint</p>
-                        <p class="text-gray-600 mb-6">
-                            សិក្សាពីមូលដ្ឋានគ្រឹះនៃការប្រើប្រាស់កុំព្យូទ័រសម្រាប់ការងារការិយាល័យ។</p>
-                        <div class="flex justify-between items-center pt-4 border-t border-gray-100 mt-auto">
-                            <span class="text-2xl font-bold text-red-500">$25 <span
-                                    class="text-sm text-gray-500 font-normal">/ វគ្គ</span></span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">រដ្ឋបាលកុំព្យូទ័រ</h3>
+                        <p class="text-xs text-blue-600 font-bold mb-4 bg-blue-50/80 inline-block px-3 py-1 rounded-lg w-fit">Word, Excel, PowerPoint</p>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">សិក្សាពីមូលដ្ឋានគ្រឹះនៃការប្រើប្រាស់កុំព្យូទ័រសម្រាប់ការងារការិយាល័យ និងរដ្ឋបាលទូទៅ។</p>
+                        <div class="flex justify-between items-center pt-5 border-t border-slate-100 mt-auto">
+                            <div>
+                                <span class="text-2xl font-extrabold text-slate-900">$25</span>
+                                <span class="text-xs text-slate-500 font-medium">/ វគ្គ</span>
+                            </div>
                             <a href="online-register.html"
-                                class="bg-[#0088cc] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0077b3] transition-colors shadow-md hover:shadow-lg">ចុះឈ្មោះ</a>
-                        </div>
-                    </div>
-                </div>
-                <div
-                    class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col h-full">
-                    <div class="h-2 bg-gradient-to-r from-green-400 to-green-600"></div>
-                    <div class="p-8 flex flex-col flex-grow">
-                        <div
-                            class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-6 text-green-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl xl:text-2xl font-bold text-gray-800 mb-2 truncate"
-                            title="រចនាវែបសាយ (Web Dev)">រចនាវែបសាយ (Web Dev)</h3>
-                        <p
-                            class="text-sm text-green-600 font-bold mb-4 bg-green-50 inline-block px-3 py-1 rounded-full">
-                            HTML, CSS, JS, Coding</p>
-                        <p class="text-gray-600 mb-6">រៀនសរសេរកូដបង្កើតវែបសាយផ្ទាល់ខ្លួន ពីកម្រិតដំបូងដល់កម្រិតខ្ពស់។
-                        </p>
-                        <div class="flex justify-between items-center pt-4 border-t border-gray-100 mt-auto">
-                            <span class="text-2xl font-bold text-red-500">$120 <span
-                                    class="text-sm text-gray-500 font-normal">/ វគ្គ</span></span>
-                            <a href="online-register.html"
-                                class="bg-[#0088cc] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0077b3] transition-colors shadow-md hover:shadow-lg">ចុះឈ្មោះ</a>
-                        </div>
-                    </div>
-                </div>
-                <div
-                    class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col h-full">
-                    <div class="h-2 bg-gradient-to-r from-purple-400 to-purple-600"></div>
-                    <div class="p-8 flex flex-col flex-grow">
-                        <div
-                            class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-6 text-purple-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl xl:text-2xl font-bold text-gray-800 mb-2 truncate"
-                            title="រចនាក្រាហ្វិក (Design)">រចនាក្រាហ្វិក (Design)</h3>
-                        <p
-                            class="text-sm text-purple-600 font-bold mb-4 bg-purple-50 inline-block px-3 py-1 rounded-full">
-                            Photoshop, Illustrator</p>
-                        <p class="text-gray-600 mb-6">រៀនពីរបៀបឌីហ្សាញឡូហ្គោ ខិត្ដប័ណ្ណ
-                            និងបដាផ្សព្វផ្សាយផ្សេងៗប្រកបដោយវិជ្ជាជីវៈ។</p>
-                        <div class="flex justify-between items-center pt-4 border-t border-gray-100 mt-auto">
-                            <span class="text-2xl font-bold text-red-500">$50 <span
-                                    class="text-sm text-gray-500 font-normal">/ វគ្គ</span></span>
-                            <a href="online-register.html"
-                                class="bg-[#0088cc] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0077b3] transition-colors shadow-md hover:shadow-lg">ចុះឈ្មោះ</a>
+                                class="bg-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-700 transition-colors shadow-sm hover:shadow-md">ចុះឈ្មោះ</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- កុំព្យូទ័ររដ្ឋបាលកម្រិតខ្ពស់ -->
-                <div
-                    class="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col h-full">
-                    <div class="h-2 bg-gradient-to-r from-orange-400 to-orange-600"></div>
-                    <div class="p-8 flex flex-col flex-grow">
-                        <div
-                            class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 text-orange-600">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
-                                </path>
-                            </svg>
+                <!-- Course 2 -->
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-orange-500 to-amber-500"></div>
+                    <div class="p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-13 h-13 p-3 bg-orange-50 rounded-2xl flex items-center justify-center text-orange-600">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-orange-700 bg-orange-50 px-3 py-1 rounded-full">កម្រិតខ្ពស់</span>
                         </div>
-                        <h3 class="text-xl xl:text-2xl font-bold text-gray-800 mb-2 truncate"
-                            title="រដ្ឋបាលកម្រិតខ្ពស់">រដ្ឋបាលកម្រិតខ្ពស់</h3>
-                        <p
-                            class="text-sm text-orange-600 font-bold mb-4 bg-orange-50 inline-block px-3 py-1 rounded-full">
-                            Adv. Word, Excel, VBA</p>
-                        <p class="text-gray-600 mb-6">សិក្សាស៊ីជម្រៅលើ Advance Word, Advance Excel និងការប្រើប្រាស់ VBA
-                            Code។</p>
-                        <div class="flex justify-between items-center pt-4 border-t border-gray-100 mt-auto">
-                            <span class="text-2xl font-bold text-red-500">$40 <span
-                                    class="text-sm text-gray-500 font-normal">/ វគ្គ</span></span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">រដ្ឋបាលកម្រិតខ្ពស់</h3>
+                        <p class="text-xs text-orange-600 font-bold mb-4 bg-orange-50/80 inline-block px-3 py-1 rounded-lg w-fit">Adv. Word, Excel, VBA</p>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">សិក្សាស៊ីជម្រៅលើ Advance Word, Advance Excel និងការប្រើប្រាស់ VBA Code។</p>
+                        <div class="flex justify-between items-center pt-5 border-t border-slate-100 mt-auto">
+                            <div>
+                                <span class="text-2xl font-extrabold text-slate-900">$40</span>
+                                <span class="text-xs text-slate-500 font-medium">/ វគ្គ</span>
+                            </div>
                             <a href="online-register.html"
-                                class="bg-[#0088cc] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0077b3] transition-colors shadow-md hover:shadow-lg">ចុះឈ្មោះ</a>
+                                class="bg-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-700 transition-colors shadow-sm hover:shadow-md">ចុះឈ្មោះ</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-purple-500 to-fuchsia-600"></div>
+                    <div class="p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-13 h-13 p-3 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full">ច្នៃប្រឌិត</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">រចនាក្រាហ្វិក (Design)</h3>
+                        <p class="text-xs text-purple-600 font-bold mb-4 bg-purple-50/80 inline-block px-3 py-1 rounded-lg w-fit">Photoshop, Illustrator</p>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">រៀនពីរបៀបឌីហ្សាញឡូហ្គោ ខិត្ដប័ណ្ណ និងបដាផ្សព្វផ្សាយផ្សេងៗប្រកបដោយវិជ្ជាជីវៈ។</p>
+                        <div class="flex justify-between items-center pt-5 border-t border-slate-100 mt-auto">
+                            <div>
+                                <span class="text-2xl font-extrabold text-slate-900">$50</span>
+                                <span class="text-xs text-slate-500 font-medium">/ វគ្គ</span>
+                            </div>
+                            <a href="online-register.html"
+                                class="bg-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-700 transition-colors shadow-sm hover:shadow-md">ចុះឈ្មោះ</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="bg-white rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden border border-slate-200/80 flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-emerald-500 to-teal-600"></div>
+                    <div class="p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-13 h-13 p-3 bg-emerald-50 rounded-2xl flex items-center justify-center text-emerald-600">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">ជំនាញ IT</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">រចនាវែបសាយ (Web Dev)</h3>
+                        <p class="text-xs text-emerald-600 font-bold mb-4 bg-emerald-50/80 inline-block px-3 py-1 rounded-lg w-fit">HTML, CSS, JS, Coding</p>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">រៀនសរសេរកូដបង្កើតវែបសាយផ្ទាល់ខ្លួន ពីកម្រិតដំបូងដល់កម្រិតខ្ពស់។</p>
+                        <div class="flex justify-between items-center pt-5 border-t border-slate-100 mt-auto">
+                            <div>
+                                <span class="text-2xl font-extrabold text-slate-900">$120</span>
+                                <span class="text-xs text-slate-500 font-medium">/ វគ្គ</span>
+                            </div>
+                            <a href="online-register.html"
+                                class="bg-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-700 transition-colors shadow-sm hover:shadow-md">ចុះឈ្មោះ</a>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Online Classes Highlight Banner -->
+            <div class="mt-14 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 rounded-3xl p-8 sm:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="space-y-2 text-center md:text-left">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">សិក្សាអនឡាញតម្លៃពិសេស</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">ចង់ចុះឈ្មោះរៀនថ្នាក់អនឡាញចាប់ពី $12 ឡើងទៅ?</h2>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-2xl">មានវគ្គ ការងាររដ្ឋបាល ($12), គណនេយ្យ ($12), បញ្ចាំងស្លាយ ($12), គណនេយ្យកម្រិតខ្ពស់ ($32), កាត់តរូបភាព ($32) និងភាសាសរសេរកម្មវិធី ($36)។</p>
+                </div>
+                <a href="online-register.html"
+                    class="shrink-0 bg-gradient-to-r from-emerald-500 to-teal-500 text-white px-7 py-4 rounded-2xl font-bold shadow-lg hover:shadow-emerald-500/30 hover:-translate-y-0.5 transition-all">
+                    ចុះឈ្មោះអនឡាញឥឡូវនេះ →
+                </a>
+            </div>
         </div>
     </section>
 
-    <footer class="bg-gray-800 text-white text-center py-4">
-        <p>&copy; <span id="year"></span> <span class="text-km">មជ្ឈមណ្ឌលមិត្តពូកែ</span><span
-                class="text-en notranslate">TheBravoCenter</span>. រក្សាសិទ្ធិគ្រប់យ៉ាង.</p>
-        <p class="mt-2 text-sm text-gray-300">បង្កើតគេហទំព័រដោយ លោកគ្រូ <strong class="text-white notranslate">សំ
-                គឹមឆេង</strong></p>
-        <!-- ផ្ទាំងបង្ហាញចំនួនអ្នកចូលទស្សនាវេបសាយ -->
-        <div class="mt-4 flex justify-center items-center gap-3 min-h-[40px]">
-            <span class="text-sm font-medium tracking-wide text-gray-300">ចំនួនអ្នកចូលទស្សនា៖</span>
-            <img src="https://hits.sh/thebravocenter.com.svg?style=for-the-badge&label=%20&color=2563eb"
-                alt="Visitor Counter" class="h-7 shadow-sm rounded">
-        </div>
-        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-    </footer>
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
 
     <!-- Google Translate Widget -->
     <div id="google_translate_element"
-        class="fixed bottom-4 left-4 z-50 bg-white/90 backdrop-blur-sm p-2 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all">
+        class="fixed bottom-4 left-4 z-50 bg-white/95 backdrop-blur-md p-1.5 rounded-xl shadow-lg border border-slate-200/80 hover:shadow-xl transition-all">
     </div>
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({ pageLanguage: 'km', includedLanguages: 'km,en' }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript"
-        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
-
-    <!-- បញ្ចូល Navbar Component JS -->
     <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/footer.js"></script>
 </body>
 
 </html>
