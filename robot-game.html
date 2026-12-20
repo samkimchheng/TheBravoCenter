@@ -8,6 +8,8 @@
     <link rel="icon" type="image/jpeg" href="assets/images/a.jpg">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Three.js សម្រាប់រ៉ូបូត 3D ពិតៗ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <!-- Google Fonts: Kantumruy Pro & Plus Jakarta Sans -->
     <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -564,140 +566,19 @@
                     </div>
                 </div>
 
-                <!-- ផ្នែកកណ្តាល៖ រ៉ូបូតពណ៌សឈរយ៉ាងសង្ហា ស្វាគមន៍អ្នកលេង បង្វិលខ្លួន និងលោតបង្ហាញថាមពល -->
+                <!-- ផ្នែកកណ្តាល៖ រ៉ូបូត 3D ពណ៌សពិតៗ ឈរយ៉ាងសង្ហា គ្រវីដៃស្វាគមន៍ បង្វិលខ្លួនមូល 360° និងលោតបង្ហាញថាមពល -->
                 <div class="lg:col-span-4 order-1 lg:order-2 flex justify-center">
-                    <div class="hero-stage-3d relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center">
+                    <div class="relative w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center">
                         <!-- Ambient Backlight -->
-                        <div class="absolute inset-6 rounded-full bg-cyan-500/20 blur-3xl animate-pulse pointer-events-none"></div>
+                        <div class="absolute inset-8 rounded-full bg-cyan-500/20 blur-3xl animate-pulse pointer-events-none"></div>
 
                         <!-- Floating Greeting Pill -->
-                        <div class="absolute top-1 -right-2 sm:right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-xs font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce" style="animation-duration: 3s;">
+                        <div class="absolute top-0 right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-xs font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce pointer-events-none" style="animation-duration: 3s;">
                             សួស្តី! តោះលេងជាមួយខ្ញុំ ⚡
                         </div>
 
-                        <!-- Full-Body Articulated White Robot SVG (Jump & 360 Spin Showcase) -->
-                        <svg class="hero-jump-spin w-full h-full relative z-10 drop-shadow-[0_14px_26px_rgba(6,182,212,0.35)]" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <linearGradient id="whiteArmor" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#ffffff" />
-                                    <stop offset="55%" stop-color="#e2e8f0" />
-                                    <stop offset="100%" stop-color="#94a3b8" />
-                                </linearGradient>
-                                <linearGradient id="darkJoint" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#475569" />
-                                    <stop offset="100%" stop-color="#0f172a" />
-                                </linearGradient>
-                                <linearGradient id="cyanGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#67e8f9" />
-                                    <stop offset="100%" stop-color="#0284c7" />
-                                </linearGradient>
-                                <radialGradient id="powerOrbGrad" cx="50%" cy="50%" r="50%">
-                                    <stop offset="0%" stop-color="#ffffff" />
-                                    <stop offset="40%" stop-color="#22d3ee" />
-                                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
-                                </radialGradient>
-                                <filter id="cyanBloom" x="-40%" y="-40%" width="180%" height="180%">
-                                    <feGaussianBlur stdDeviation="3" result="blur" />
-                                    <feMerge>
-                                        <feMergeNode in="blur" />
-                                        <feMergeNode in="SourceGraphic" />
-                                    </feMerge>
-                                </filter>
-                            </defs>
-
-                            <!-- Holographic Standing Pedestal -->
-                            <ellipse cx="100" cy="202" rx="54" ry="10" fill="rgba(6,182,212,0.12)" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4" />
-                            <ellipse cx="100" cy="202" rx="38" ry="6" fill="rgba(14,165,233,0.22)" />
-
-                            <!-- Heroic Standing Legs -->
-                            <g id="hero-legs">
-                                <path d="M 80 132 L 120 132 L 114 146 L 86 146 Z" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.5" />
-                                <rect x="94" y="135" width="12" height="6" rx="2" fill="#22d3ee" filter="url(#cyanBloom)" />
-
-                                <g>
-                                    <rect x="76" y="142" width="16" height="26" rx="6" transform="rotate(6 84 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <circle cx="82" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
-                                    <circle cx="82" cy="168" r="2.2" fill="#22d3ee" />
-                                    <rect x="74" y="170" width="15" height="24" rx="5" transform="rotate(3 81 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <path d="M 67 192 L 90 192 L 92 200 C 92 202 90 203 87 203 L 68 203 C 65 203 64 201 65 198 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <rect x="68" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
-                                </g>
-
-                                <g>
-                                    <rect x="108" y="142" width="16" height="26" rx="6" transform="rotate(-6 116 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <circle cx="118" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
-                                    <circle cx="118" cy="168" r="2.2" fill="#22d3ee" />
-                                    <rect x="111" y="170" width="15" height="24" rx="5" transform="rotate(-3 119 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <path d="M 110 192 L 133 192 L 135 198 C 136 201 135 203 132 203 L 113 203 C 110 203 108 202 108 200 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <rect x="112" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
-                                </g>
-                            </g>
-
-                            <!-- Upper Body -->
-                            <g class="hero-upper-body">
-                                <path d="M 68 88 L 54 78 L 58 112 L 72 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
-                                <path d="M 132 88 L 146 78 L 142 112 L 128 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
-
-                                <!-- Left Arm: Charging Energy Orb -->
-                                <g class="hero-power-arm">
-                                    <circle cx="72" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <rect x="52" y="92" width="14" height="24" rx="6" transform="rotate(28 66 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                                    <circle cx="52" cy="114" r="5" fill="url(#darkJoint)" />
-                                    <rect x="34" y="95" width="13" height="24" rx="5.5" transform="rotate(-38 52 114)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                                    <circle cx="38" cy="98" r="5.5" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-                                    <g class="energy-orb">
-                                        <circle cx="33" cy="82" r="15" fill="url(#powerOrbGrad)" />
-                                        <circle cx="33" cy="82" r="6.5" fill="#e0f2fe" filter="url(#cyanBloom)" />
-                                        <path d="M 35 74 L 30 82 L 34 82 L 31 90" stroke="#0284c7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-                                    </g>
-                                </g>
-
-                                <!-- Right Arm: Waving -->
-                                <g class="hero-wave-arm">
-                                    <circle cx="128" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                                    <rect x="128" y="80" width="24" height="13" rx="6" transform="rotate(-35 128 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                                    <g class="hero-wave-forearm">
-                                        <circle cx="147" cy="76" r="5" fill="url(#darkJoint)" />
-                                        <rect x="142" y="48" width="12" height="26" rx="5.5" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                                        <rect x="146" y="56" width="3.5" height="10" rx="1.5" fill="#22d3ee" />
-                                        <path d="M 141 48 C 141 41 155 41 155 48 L 154 53 L 142 53 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.4" />
-                                        <line x1="143" y1="44" x2="141" y2="38" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                        <line x1="147" y1="43" x2="147" y2="36" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                        <line x1="151" y1="43" x2="152" y2="37" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                        <line x1="154" y1="46" x2="158" y2="42" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                    </g>
-                                </g>
-
-                                <!-- Torso -->
-                                <rect x="84" y="118" width="32" height="16" rx="5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.4" />
-                                <path d="M 74 84 L 126 84 L 122 122 L 78 122 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
-                                <path d="M 80 90 L 120 90 L 116 116 L 84 116 Z" fill="none" stroke="#94a3b8" stroke-width="1" />
-                                <circle cx="100" cy="102" r="9.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
-                                <circle cx="100" cy="102" r="5.5" fill="url(#cyanGlowGrad)" filter="url(#cyanBloom)" />
-                                <circle cx="100" cy="102" r="2.5" fill="#ffffff" />
-
-                                <!-- Neck -->
-                                <rect x="92" y="72" width="16" height="13" rx="3" fill="url(#darkJoint)" />
-                                <rect x="98" y="73" width="4" height="11" fill="#64748b" />
-
-                                <!-- Helmet -->
-                                <g class="hero-head">
-                                    <line x1="100" y1="30" x2="100" y2="18" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
-                                    <circle cx="100" cy="16" r="4.5" fill="#22d3ee" filter="url(#cyanBloom)" />
-                                    <circle cx="100" cy="16" r="2" fill="#ffffff" />
-                                    <rect x="65" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-                                    <rect x="127" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-                                    <rect x="72" y="29" width="56" height="46" rx="18" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" />
-                                    <rect x="82" y="33" width="36" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
-                                    <rect x="79" y="42" width="42" height="19" rx="7" fill="#020617" stroke="#334155" stroke-width="1.2" />
-                                    <ellipse cx="90" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
-                                    <ellipse cx="110" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
-                                    <circle cx="91.5" cy="50.5" r="1.2" fill="#ffffff" />
-                                    <circle cx="111.5" cy="50.5" r="1.2" fill="#ffffff" />
-                                    <rect x="93" y="66" width="14" height="3.5" rx="1.75" fill="#22d3ee" opacity="0.85" />
-                                </g>
-                            </g>
-                        </svg>
+                        <!-- Real-Time 3D WebGL Robot Canvas -->
+                        <canvas id="hero-robot-3d" class="w-full h-full relative z-10 cursor-grab active:cursor-grabbing"></canvas>
                     </div>
                 </div>
 
@@ -2302,6 +2183,423 @@
 
         // ចាប់ផ្តើមលើកដំបូងបំផុត
         updateGlobalHighScore();
+
+        // ================= ប្រព័ន្ធបង្ហាញរ៉ូបូត 3D ពិតៗ (Three.js Volumetric White Cyber Robot) =================
+        (function initHeroRobot3D() {
+            const canvas3d = document.getElementById('hero-robot-3d');
+            if (!canvas3d || typeof THREE === 'undefined') return;
+
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+            camera.position.set(0, 0.35, 6.4);
+            camera.lookAt(0, 0.15, 0);
+
+            const renderer = new THREE.WebGLRenderer({ canvas: canvas3d, alpha: true, antialias: true });
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+            renderer.outputEncoding = THREE.sRGBEncoding;
+
+            function resize3D() {
+                const w = canvas3d.clientWidth || 300;
+                const h = canvas3d.clientHeight || 300;
+                renderer.setSize(w, h, false);
+                camera.aspect = w / h;
+                camera.updateProjectionMatrix();
+            }
+            resize3D();
+            window.addEventListener('resize', resize3D);
+
+            // Studio 3-Point Lighting
+            scene.add(new THREE.AmbientLight(0xdbeafe, 0.85));
+
+            const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
+            keyLight.position.set(4, 6, 5);
+            scene.add(keyLight);
+
+            const rimLight = new THREE.PointLight(0x22d3ee, 2.2, 16);
+            rimLight.position.set(-4, 2.5, -3);
+            scene.add(rimLight);
+
+            const fillLight = new THREE.PointLight(0x818cf8, 1.3, 14);
+            fillLight.position.set(3.5, -1, 3);
+            scene.add(fillLight);
+
+            // PBR Materials
+            const whiteArmorMat = new THREE.MeshStandardMaterial({
+                color: 0xf8fafc,
+                metalness: 0.28,
+                roughness: 0.2
+            });
+            const silverMat = new THREE.MeshStandardMaterial({
+                color: 0xcbd5e1,
+                metalness: 0.45,
+                roughness: 0.28
+            });
+            const darkJointMat = new THREE.MeshStandardMaterial({
+                color: 0x1e293b,
+                metalness: 0.6,
+                roughness: 0.38
+            });
+            const visorMat = new THREE.MeshStandardMaterial({
+                color: 0x020617,
+                metalness: 0.9,
+                roughness: 0.08
+            });
+            const cyanGlowMat = new THREE.MeshStandardMaterial({
+                color: 0x22d3ee,
+                emissive: 0x22d3ee,
+                emissiveIntensity: 1.5,
+                roughness: 0.2
+            });
+            const flameMat = new THREE.MeshBasicMaterial({
+                color: 0x38bdf8,
+                transparent: true,
+                opacity: 0.85
+            });
+
+            // Holographic 3D Pedestal Ring
+            const pedestalGroup = new THREE.Group();
+            pedestalGroup.position.y = -1.55;
+            scene.add(pedestalGroup);
+
+            const outerRing = new THREE.Mesh(
+                new THREE.TorusGeometry(1.12, 0.025, 16, 64),
+                new THREE.MeshBasicMaterial({ color: 0x22d3ee, transparent: true, opacity: 0.75 })
+            );
+            outerRing.rotation.x = Math.PI / 2;
+            pedestalGroup.add(outerRing);
+
+            const innerDisc = new THREE.Mesh(
+                new THREE.CylinderGeometry(0.95, 1.05, 0.06, 48),
+                new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.7, roughness: 0.3, transparent: true, opacity: 0.8 })
+            );
+            innerDisc.position.y = -0.04;
+            pedestalGroup.add(innerDisc);
+
+            // Root Robot Group (moves up/down & spins 360° smoothly)
+            const robotGroup = new THREE.Group();
+            scene.add(robotGroup);
+
+            // --- TORSO (Volumetric Rounded White Chest) ---
+            const torsoGroup = new THREE.Group();
+            torsoGroup.position.y = 0.05;
+            robotGroup.add(torsoGroup);
+
+            // Sculpted rounded chest cylinder + beveled top/bottom spheres
+            const chestCore = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.36, 0.76, 32), whiteArmorMat);
+            chestCore.scale.set(1.18, 1, 0.78);
+            torsoGroup.add(chestCore);
+
+            const chestTopCap = new THREE.Mesh(new THREE.SphereGeometry(0.45, 32, 16), whiteArmorMat);
+            chestTopCap.scale.set(1.18, 0.38, 0.78);
+            chestTopCap.position.y = 0.36;
+            torsoGroup.add(chestTopCap);
+
+            // Waist Carbon Joint
+            const waist = new THREE.Mesh(new THREE.CylinderGeometry(0.31, 0.34, 0.24, 24), darkJointMat);
+            waist.scale.set(1.08, 1, 0.75);
+            waist.position.y = -0.46;
+            torsoGroup.add(waist);
+
+            // Pelvis White Armor
+            const pelvis = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.26, 0.26, 24), whiteArmorMat);
+            pelvis.scale.set(1.12, 1, 0.78);
+            pelvis.position.y = -0.66;
+            torsoGroup.add(pelvis);
+
+            // Glowing 3D Arc Reactor on Chest
+            const reactorRing = new THREE.Mesh(new THREE.TorusGeometry(0.14, 0.028, 16, 32), darkJointMat);
+            reactorRing.position.set(0, 0.1, 0.36);
+            torsoGroup.add(reactorRing);
+
+            const reactorGlow = new THREE.Mesh(new THREE.SphereGeometry(0.11, 24, 24), cyanGlowMat);
+            reactorGlow.scale.set(1, 1, 0.45);
+            reactorGlow.position.set(0, 0.1, 0.35);
+            torsoGroup.add(reactorGlow);
+
+            // --- 3D TWIN-THRUSTER JETPACK ON BACK (Visible during 360° Spin!) ---
+            const jetpack = new THREE.Group();
+            jetpack.position.set(0, 0.08, -0.42);
+            torsoGroup.add(jetpack);
+
+            const packBody = new THREE.Mesh(new THREE.BoxGeometry(0.54, 0.56, 0.22), silverMat);
+            jetpack.add(packBody);
+
+            const thrusterFlames = [];
+            [-0.17, 0.17].forEach(tx => {
+                const pod = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.5, 20), darkJointMat);
+                pod.position.set(tx, -0.02, -0.08);
+                jetpack.add(pod);
+
+                const ring = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.018, 12, 24), cyanGlowMat);
+                ring.rotation.x = Math.PI / 2;
+                ring.position.set(tx, -0.26, -0.08);
+                jetpack.add(ring);
+
+                const flame = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.42, 16), flameMat);
+                flame.rotation.x = Math.PI;
+                flame.position.set(tx, -0.48, -0.08);
+                flame.scale.set(0.01, 0.01, 0.01);
+                jetpack.add(flame);
+                thrusterFlames.push(flame);
+            });
+
+            // --- HEAD (Volumetric 3D Glossy White Helmet) ---
+            const headGroup = new THREE.Group();
+            headGroup.position.y = 0.88;
+            torsoGroup.add(headGroup);
+
+            const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.16, 0.24, 20), darkJointMat);
+            neck.position.y = -0.34;
+            headGroup.add(neck);
+
+            const helmet = new THREE.Mesh(new THREE.SphereGeometry(0.44, 36, 28), whiteArmorMat);
+            helmet.scale.set(1.06, 0.96, 0.96);
+            headGroup.add(helmet);
+
+            // Curved Dark 3D Visor
+            const visor = new THREE.Mesh(
+                new THREE.SphereGeometry(0.415, 32, 20, -Math.PI * 0.34, Math.PI * 0.68, Math.PI * 0.34, Math.PI * 0.28),
+                visorMat
+            );
+            visor.scale.set(1.08, 0.98, 1.02);
+            visor.rotation.y = Math.PI / 2;
+            headGroup.add(visor);
+
+            // Glowing 3D Cyan Eyes
+            const leftEye = new THREE.Mesh(new THREE.SphereGeometry(0.068, 18, 18), cyanGlowMat);
+            leftEye.scale.set(1.35, 0.65, 0.5);
+            leftEye.position.set(-0.14, 0.02, 0.41);
+            headGroup.add(leftEye);
+
+            const rightEye = leftEye.clone();
+            rightEye.position.x = 0.14;
+            headGroup.add(rightEye);
+
+            // 3D Ear Comm Pods
+            [-0.46, 0.46].forEach(ex => {
+                const ear = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.09, 20), darkJointMat);
+                ear.rotation.z = Math.PI / 2;
+                ear.position.set(ex, 0.0, 0);
+                headGroup.add(ear);
+
+                const earGlow = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.016, 12, 24), cyanGlowMat);
+                earGlow.rotation.y = Math.PI / 2;
+                earGlow.position.set(ex > 0 ? ex + 0.045 : ex - 0.045, 0, 0);
+                headGroup.add(earGlow);
+            });
+
+            // 3D Antenna
+            const antennaStem = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.032, 0.24, 12), silverMat);
+            antennaStem.position.y = 0.52;
+            headGroup.add(antennaStem);
+
+            const antennaTip = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 16), cyanGlowMat);
+            antennaTip.position.y = 0.65;
+            headGroup.add(antennaTip);
+
+            // --- RIGHT ARM (Waving Warmly to Welcome Player) ---
+            const rightShoulder = new THREE.Group();
+            rightShoulder.position.set(0.62, 0.3, 0);
+            torsoGroup.add(rightShoulder);
+
+            const rPauldron = new THREE.Mesh(new THREE.SphereGeometry(0.17, 24, 24), whiteArmorMat);
+            rightShoulder.add(rPauldron);
+
+            const rUpperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.09, 0.44, 20), whiteArmorMat);
+            rUpperArm.position.y = -0.24;
+            rightShoulder.add(rUpperArm);
+
+            const rightElbow = new THREE.Group();
+            rightElbow.position.y = -0.46;
+            rightShoulder.add(rightElbow);
+
+            rightElbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.1, 20, 20), darkJointMat));
+
+            const rForearm = new THREE.Mesh(new THREE.CylinderGeometry(0.095, 0.085, 0.42, 20), whiteArmorMat);
+            rForearm.position.y = -0.22;
+            rightElbow.add(rForearm);
+
+            const rHand = new THREE.Mesh(new THREE.SphereGeometry(0.11, 20, 20), whiteArmorMat);
+            rHand.scale.set(1.05, 1.15, 0.7);
+            rHand.position.y = -0.46;
+            rightElbow.add(rHand);
+
+            // --- LEFT ARM (Holding Pulsing 3D Energy Orb) ---
+            const leftShoulder = new THREE.Group();
+            leftShoulder.position.set(-0.62, 0.3, 0);
+            torsoGroup.add(leftShoulder);
+
+            leftShoulder.add(new THREE.Mesh(new THREE.SphereGeometry(0.17, 24, 24), whiteArmorMat));
+
+            const lUpperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.09, 0.44, 20), whiteArmorMat);
+            lUpperArm.position.y = -0.24;
+            leftShoulder.add(lUpperArm);
+
+            const leftElbow = new THREE.Group();
+            leftElbow.position.y = -0.46;
+            leftShoulder.add(leftElbow);
+
+            leftElbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.1, 20, 20), darkJointMat));
+
+            const lForearm = new THREE.Mesh(new THREE.CylinderGeometry(0.095, 0.085, 0.42, 20), whiteArmorMat);
+            lForearm.position.y = -0.22;
+            leftElbow.add(lForearm);
+
+            const lHand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 20), darkJointMat);
+            lHand.position.y = -0.46;
+            leftElbow.add(lHand);
+
+            // Floating 3D Power Energy Orb above Left Hand
+            const orbGroup = new THREE.Group();
+            orbGroup.position.set(0, -0.74, 0.06);
+            leftElbow.add(orbGroup);
+
+            const orbCore = new THREE.Mesh(new THREE.SphereGeometry(0.15, 24, 24), cyanGlowMat);
+            orbGroup.add(orbCore);
+
+            const orbRing1 = new THREE.Mesh(
+                new THREE.TorusGeometry(0.24, 0.015, 12, 36),
+                new THREE.MeshBasicMaterial({ color: 0x67e8f9, transparent: true, opacity: 0.85 })
+            );
+            orbGroup.add(orbRing1);
+
+            const orbRing2 = orbRing1.clone();
+            orbRing2.rotation.x = Math.PI / 2;
+            orbGroup.add(orbRing2);
+
+            // Pose Left Arm forward to showcase Energy Orb
+            leftShoulder.rotation.z = -0.42;
+            leftShoulder.rotation.x = -0.55;
+            leftElbow.rotation.x = -0.95;
+
+            // --- ARTICULATED 3D LEGS ---
+            function createLeg(xPos) {
+                const hip = new THREE.Group();
+                hip.position.set(xPos, -0.76, 0);
+                torsoGroup.add(hip);
+
+                const thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.115, 0.48, 22), whiteArmorMat);
+                thigh.position.y = -0.24;
+                hip.add(thigh);
+
+                const knee = new THREE.Group();
+                knee.position.y = -0.48;
+                hip.add(knee);
+
+                knee.add(new THREE.Mesh(new THREE.SphereGeometry(0.115, 20, 20), darkJointMat));
+
+                const shin = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.1, 0.46, 22), whiteArmorMat);
+                shin.position.y = -0.24;
+                knee.add(shin);
+
+                // Sculpted 3D Cyber Boot
+                const boot = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.14, 0.36), whiteArmorMat);
+                boot.position.set(0, -0.49, 0.06);
+                knee.add(boot);
+
+                const sole = new THREE.Mesh(new THREE.BoxGeometry(0.23, 0.035, 0.37), cyanGlowMat);
+                sole.position.set(0, -0.56, 0.06);
+                knee.add(sole);
+
+                return { hip, knee };
+            }
+
+            const leftLeg = createLeg(-0.23);
+            const rightLeg = createLeg(0.23);
+            leftLeg.hip.rotation.z = -0.08;
+            rightLeg.hip.rotation.z = 0.08;
+
+            // Interactive Mouse/Touch Drag to inspect 3D Robot
+            let isDragging = false;
+            let prevPointerX = 0;
+            let userSpinOffset = 0;
+
+            canvas3d.addEventListener('pointerdown', (e) => {
+                isDragging = true;
+                prevPointerX = e.clientX;
+            });
+            window.addEventListener('pointermove', (e) => {
+                if (!isDragging) return;
+                userSpinOffset += (e.clientX - prevPointerX) * 0.012;
+                prevPointerX = e.clientX;
+            });
+            window.addEventListener('pointerup', () => { isDragging = false; });
+
+            // Animation Loop (auto-skips when game is active)
+            const clock = new THREE.Clock();
+            function animate3D() {
+                requestAnimationFrame(animate3D);
+                if (gameActive) return;
+
+                const t = clock.getElapsedTime();
+                const cycle = t % 5.0; // 5-second showcase cycle
+
+                // Subtle Breathing & Head Nod
+                torsoGroup.position.y = 0.05 + Math.sin(t * 2.5) * 0.025;
+                headGroup.rotation.y = Math.sin(t * 1.4) * 0.14;
+                headGroup.rotation.z = Math.sin(t * 1.8) * 0.04;
+
+                // Blink Eyes periodically
+                const blinkPhase = t % 3.2;
+                const eyeScaleY = (blinkPhase > 3.05 && blinkPhase < 3.16) ? 0.12 : 0.65;
+                leftEye.scale.y = eyeScaleY;
+                rightEye.scale.y = eyeScaleY;
+
+                // Right Arm Warm Wave
+                rightShoulder.rotation.z = 2.45 + Math.sin(t * 3.5) * 0.15;
+                rightShoulder.rotation.x = -0.2;
+                rightElbow.rotation.z = Math.sin(t * 7.0) * 0.42;
+
+                // Energy Orb Spin & Pulse
+                const orbPulse = 1 + Math.sin(t * 5.0) * 0.14;
+                orbCore.scale.set(orbPulse, orbPulse, orbPulse);
+                orbRing1.rotation.z = t * 2.6;
+                orbRing1.rotation.y = t * 1.8;
+                orbRing2.rotation.x = Math.PI / 2 + t * 2.2;
+                orbRing2.rotation.z = -t * 1.9;
+
+                // Pedestal Ring Rotation
+                outerRing.rotation.z = t * 0.8;
+
+                // Showcase Jump + True Volumetric 360° Spin (from t=2.2s to t=4.2s)
+                let jumpY = 0;
+                let autoSpinY = Math.sin(t * 1.1) * 0.18;
+                let kneeBend = 0;
+                let flameScale = 0.01;
+
+                if (cycle > 2.0 && cycle <= 2.35) {
+                    // Crouch anticipation
+                    const p = (cycle - 2.0) / 0.35;
+                    const s = Math.sin(p * Math.PI);
+                    jumpY = -0.14 * s;
+                    kneeBend = 0.35 * s;
+                } else if (cycle > 2.35 && cycle <= 4.15) {
+                    // Jump High + Smooth 360° 3D Spin!
+                    const p = (cycle - 2.35) / 1.8;
+                    jumpY = Math.sin(p * Math.PI) * 0.85;
+                    // Smooth ease-in-out 360° rotation
+                    const easeSpin = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+                    autoSpinY = easeSpin * Math.PI * 2;
+                    kneeBend = Math.sin(p * Math.PI) * 0.45;
+                    flameScale = 0.75 + Math.random() * 0.4;
+                }
+
+                robotGroup.position.y = jumpY;
+                robotGroup.rotation.y = autoSpinY + userSpinOffset;
+
+                leftLeg.hip.rotation.x = -kneeBend * 0.6;
+                leftLeg.knee.rotation.x = kneeBend;
+                rightLeg.hip.rotation.x = -kneeBend * 0.6;
+                rightLeg.knee.rotation.x = kneeBend;
+
+                thrusterFlames.forEach(f => {
+                    f.scale.set(flameScale, flameScale, flameScale);
+                });
+
+                renderer.render(scene, camera);
+            }
+            animate3D();
+        })();
     </script>
 </body>
 </html>
