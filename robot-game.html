@@ -470,215 +470,218 @@
         </div>
 
         <!-- ================= ផ្ទាំងចាប់ផ្តើមលេង (Start Screen) ================= -->
-        <section id="start-screen" class="flex flex-col items-center text-center py-2 sm:py-4">
+        <section id="start-screen" class="flex flex-col items-center text-center py-1 sm:py-2">
 
-            <!-- Arcade Badge -->
-            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-[11px] font-bold uppercase tracking-[0.18em] mb-6">
+            <!-- Header Title -->
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-[11px] font-bold uppercase tracking-[0.18em] mb-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
                 THE BRAVO CENTER • CYBER ARCADE
             </span>
-
-            <!-- រ៉ូបូតពណ៌សឈរយ៉ាងសង្ហា ស្វាគមន៍អ្នកលេង និងបង្ហាញថាមពល (Full-Body Heroic White Cyber Robot) -->
-            <div class="relative w-64 h-64 sm:w-72 sm:h-72 mb-3 flex items-center justify-center">
-                <!-- Ambient Backlight -->
-                <div class="absolute inset-6 rounded-full bg-cyan-500/20 blur-3xl animate-pulse pointer-events-none"></div>
-
-                <!-- Floating Greeting Pill -->
-                <div class="absolute top-2 -right-2 sm:right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-[11px] font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce" style="animation-duration: 3s;">
-                    សួស្តី! តោះលេងជាមួយខ្ញុំ ⚡
-                </div>
-
-                <!-- Full-Body Articulated White Robot SVG -->
-                <svg class="w-full h-full relative z-10 drop-shadow-[0_14px_26px_rgba(6,182,212,0.35)]" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="whiteArmor" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#ffffff" />
-                            <stop offset="55%" stop-color="#e2e8f0" />
-                            <stop offset="100%" stop-color="#94a3b8" />
-                        </linearGradient>
-                        <linearGradient id="darkJoint" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#475569" />
-                            <stop offset="100%" stop-color="#0f172a" />
-                        </linearGradient>
-                        <linearGradient id="cyanGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#67e8f9" />
-                            <stop offset="100%" stop-color="#0284c7" />
-                        </linearGradient>
-                        <radialGradient id="powerOrbGrad" cx="50%" cy="50%" r="50%">
-                            <stop offset="0%" stop-color="#ffffff" />
-                            <stop offset="40%" stop-color="#22d3ee" />
-                            <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
-                        </radialGradient>
-                        <filter id="cyanBloom" x="-40%" y="-40%" width="180%" height="180%">
-                            <feGaussianBlur stdDeviation="3" result="blur" />
-                            <feMerge>
-                                <feMergeNode in="blur" />
-                                <feMergeNode in="SourceGraphic" />
-                            </feMerge>
-                        </filter>
-                    </defs>
-
-                    <!-- Holographic Standing Pedestal -->
-                    <ellipse cx="100" cy="202" rx="54" ry="10" fill="rgba(6,182,212,0.12)" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4" />
-                    <ellipse cx="100" cy="202" rx="38" ry="6" fill="rgba(14,165,233,0.22)" />
-
-                    <!-- Heroic Standing Legs (Left & Right Articulated White Armor) -->
-                    <g id="hero-legs">
-                        <!-- Pelvis / Hip Joint -->
-                        <path d="M 80 132 L 120 132 L 114 146 L 86 146 Z" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.5" />
-                        <rect x="94" y="135" width="12" height="6" rx="2" fill="#22d3ee" filter="url(#cyanBloom)" />
-
-                        <!-- Left Leg (Heroic Stance) -->
-                        <g>
-                            <rect x="76" y="142" width="16" height="26" rx="6" transform="rotate(6 84 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <circle cx="82" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
-                            <circle cx="82" cy="168" r="2.2" fill="#22d3ee" />
-                            <rect x="74" y="170" width="15" height="24" rx="5" transform="rotate(3 81 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <!-- Left Cyber Boot -->
-                            <path d="M 67 192 L 90 192 L 92 200 C 92 202 90 203 87 203 L 68 203 C 65 203 64 201 65 198 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <rect x="68" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
-                        </g>
-
-                        <!-- Right Leg (Heroic Stance) -->
-                        <g>
-                            <rect x="108" y="142" width="16" height="26" rx="6" transform="rotate(-6 116 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <circle cx="118" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
-                            <circle cx="118" cy="168" r="2.2" fill="#22d3ee" />
-                            <rect x="111" y="170" width="15" height="24" rx="5" transform="rotate(-3 119 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <!-- Right Cyber Boot -->
-                            <path d="M 110 192 L 133 192 L 135 198 C 136 201 135 203 132 203 L 113 203 C 110 203 108 202 108 200 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <rect x="112" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
-                        </g>
-                    </g>
-
-                    <!-- Upper Body (Breathing Idle Animation) -->
-                    <g class="hero-upper-body">
-                        <!-- Jetpack Wings Behind Shoulders -->
-                        <path d="M 68 88 L 54 78 L 58 112 L 72 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
-                        <path d="M 132 88 L 146 78 L 142 112 L 128 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
-
-                        <!-- Left Arm: Showcasing Power & Charging Energy Orb -->
-                        <g class="hero-power-arm">
-                            <!-- Shoulder Pauldron -->
-                            <circle cx="72" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <!-- Upper Arm -->
-                            <rect x="52" y="92" width="14" height="24" rx="6" transform="rotate(28 66 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                            <!-- Elbow -->
-                            <circle cx="52" cy="114" r="5" fill="url(#darkJoint)" />
-                            <!-- Forearm Raised Forward -->
-                            <rect x="34" y="95" width="13" height="24" rx="5.5" transform="rotate(-38 52 114)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                            <!-- Hand -->
-                            <circle cx="38" cy="98" r="5.5" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-                            <!-- Glowing Power Energy Orb (Showcasing Ability!) -->
-                            <g class="energy-orb">
-                                <circle cx="33" cy="82" r="15" fill="url(#powerOrbGrad)" />
-                                <circle cx="33" cy="82" r="6.5" fill="#e0f2fe" filter="url(#cyanBloom)" />
-                                <path d="M 35 74 L 30 82 L 34 82 L 31 90" stroke="#0284c7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-                            </g>
-                        </g>
-
-                        <!-- Right Arm: Waving Warmly to Welcome the Player -->
-                        <g class="hero-wave-arm">
-                            <!-- Shoulder Pauldron -->
-                            <circle cx="128" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
-                            <!-- Upper Arm Raised -->
-                            <rect x="128" y="80" width="24" height="13" rx="6" transform="rotate(-35 128 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                            <!-- Waving Forearm & Open Hand -->
-                            <g class="hero-wave-forearm">
-                                <circle cx="147" cy="76" r="5" fill="url(#darkJoint)" />
-                                <rect x="142" y="48" width="12" height="26" rx="5.5" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
-                                <rect x="146" y="56" width="3.5" height="10" rx="1.5" fill="#22d3ee" />
-                                <!-- Waving Cyber Hand -->
-                                <path d="M 141 48 C 141 41 155 41 155 48 L 154 53 L 142 53 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.4" />
-                                <!-- Fingers -->
-                                <line x1="143" y1="44" x2="141" y2="38" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                <line x1="147" y1="43" x2="147" y2="36" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                <line x1="151" y1="43" x2="152" y2="37" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                                <line x1="154" y1="46" x2="158" y2="42" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-                            </g>
-                        </g>
-
-                        <!-- Sculpted White Metallic Torso -->
-                        <rect x="84" y="118" width="32" height="16" rx="5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.4" />
-                        <path d="M 74 84 L 126 84 L 122 122 L 78 122 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
-                        <!-- Chest Armor Lines -->
-                        <path d="M 80 90 L 120 90 L 116 116 L 84 116 Z" fill="none" stroke="#94a3b8" stroke-width="1" />
-                        <!-- Glowing Arc Reactor Chest Core -->
-                        <circle cx="100" cy="102" r="9.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
-                        <circle cx="100" cy="102" r="5.5" fill="url(#cyanGlowGrad)" filter="url(#cyanBloom)" />
-                        <circle cx="100" cy="102" r="2.5" fill="#ffffff" />
-
-                        <!-- Hydraulic Neck -->
-                        <rect x="92" y="72" width="16" height="13" rx="3" fill="url(#darkJoint)" />
-                        <rect x="98" y="73" width="4" height="11" fill="#64748b" />
-
-                        <!-- Heroic White Helmet / Head -->
-                        <g class="hero-head">
-                            <!-- Antenna -->
-                            <line x1="100" y1="30" x2="100" y2="18" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
-                            <circle cx="100" cy="16" r="4.5" fill="#22d3ee" filter="url(#cyanBloom)" />
-                            <circle cx="100" cy="16" r="2" fill="#ffffff" />
-
-                            <!-- Ear Comm Pods -->
-                            <rect x="65" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-                            <rect x="127" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
-
-                            <!-- Helmet Shell (White Metallic) -->
-                            <rect x="72" y="29" width="56" height="46" rx="18" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" />
-                            <!-- Specular Gloss Highlight -->
-                            <rect x="82" y="33" width="36" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
-
-                            <!-- Sleek Dark Visor -->
-                            <rect x="79" y="42" width="42" height="19" rx="7" fill="#020617" stroke="#334155" stroke-width="1.2" />
-
-                            <!-- Friendly Glowing Cyan Eyes -->
-                            <ellipse cx="90" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
-                            <ellipse cx="110" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
-                            <circle cx="91.5" cy="50.5" r="1.2" fill="#ffffff" />
-                            <circle cx="111.5" cy="50.5" r="1.2" fill="#ffffff" />
-
-                            <!-- Chin Accent -->
-                            <rect x="93" y="66" width="14" height="3.5" rx="1.75" fill="#22d3ee" opacity="0.85" />
-                        </g>
-                    </g>
-                </svg>
-            </div>
-
-            <!-- ចំណងជើងធំ -->
-            <h1 class="text-3xl sm:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 py-2 leading-tight tracking-tight">
+            <h1 class="text-3xl sm:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 py-1 leading-tight tracking-tight">
                 រ៉ូបូតសង្គ្រោះថាមពល
             </h1>
-            <p class="text-slate-400 text-sm sm:text-base max-w-xl mt-2 mb-8 leading-relaxed">
+            <p class="text-slate-400 text-xs sm:text-sm max-w-xl mt-1 mb-6 leading-relaxed">
                 ជួយរ៉ូបូតរត់គេចពីឧបសគ្គឡាស៊ែរក្រហម ប្រមូលអាគុយថាមពល និងបើកខែលការពារ BRAVO ដើម្បីបំបែកកំណត់ត្រាចម្ងាយឆ្ងាយបំផុត!
             </p>
 
-            <!-- 3-Column Feature & Control Cards -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-2xl w-full mb-8 text-left">
-                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-cyan-500/40 transition-colors">
-                    <div class="w-9 h-9 rounded-xl bg-cyan-500/15 text-cyan-300 flex items-center justify-center text-lg mb-2.5">🎮</div>
-                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">លោត &amp; លោត ២ តង់</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">ចុច <strong class="text-amber-300">Spacebar</strong> ឬ <strong class="text-amber-300">ប៉ះអេក្រង់</strong> ១ ដង ឬ ២ ដងជាប់គ្នា។</p>
-                </div>
-                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-amber-500/40 transition-colors">
-                    <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-300 flex items-center justify-center text-lg mb-2.5">⚡</div>
-                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">អាគុយថាមពល</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">ប្រមូលអាគុយតាមផ្លូវ ដើម្បីទទួលបាន <strong class="text-cyan-300">+10 ពិន្ទុ</strong> បន្ថែម។</p>
-                </div>
-                <div class="bg-slate-800/50 border border-slate-700/70 rounded-2xl p-4 hover:border-indigo-500/40 transition-colors">
-                    <div class="w-9 h-9 rounded-xl bg-indigo-500/15 text-indigo-300 flex items-center justify-center text-lg mb-2.5">🛡️</div>
-                    <h3 class="text-white font-bold text-xs sm:text-sm mb-1">ខែលការពារ BRAVO</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">ការពាររ៉ូបូត <strong class="text-indigo-300">អមតៈ ៥ វិនាទី</strong> មិនខ្លាចឡាស៊ែរក្រហម។</p>
-                </div>
-            </div>
+            <!-- 3-Column Cyber Stage: [Left: Guide Cards] [Center: White Hero Robot] [Right: Start Button] -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center w-full mb-6">
 
-            <!-- ប៊ូតុងចាប់ផ្តើម -->
-            <button onclick="startGame()"
-                class="group relative w-full max-w-md py-4 px-8 bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 font-extrabold text-base sm:text-lg rounded-2xl shadow-xl shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:-translate-y-0.5 transition-all duration-200 text-white tracking-wide flex items-center justify-center gap-2.5 overflow-hidden">
-                <span>⚡ ចាប់ផ្តើមបេសកកម្មឥឡូវនេះ</span>
-                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
-                </svg>
-            </button>
+                <!-- ផ្នែកខាងឆ្វេងរ៉ូបូត៖ ផ្ទាំងណែនាំទាំង ៣ ដ៏ទាក់ទាញ -->
+                <div class="lg:col-span-4 order-3 lg:order-1 space-y-3 text-left">
+                    <div class="group relative bg-slate-800/55 hover:bg-slate-800/80 border border-slate-700/80 hover:border-cyan-400/50 rounded-2xl p-3.5 transition-all duration-200 overflow-hidden shadow-md">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-cyan-400 to-blue-500"></div>
+                        <div class="flex items-start gap-3 pl-1.5">
+                            <div class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-400/20 text-cyan-300 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">🎮</div>
+                            <div>
+                                <h3 class="text-white font-bold text-sm leading-tight mb-1">លោត &amp; លោត ២ តង់</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed">ចុច <strong class="text-amber-300">Spacebar</strong> ឬ <strong class="text-amber-300">ប៉ះអេក្រង់</strong> ១ ដង ឬ ២ ដងជាប់គ្នា។</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group relative bg-slate-800/55 hover:bg-slate-800/80 border border-slate-700/80 hover:border-amber-400/50 rounded-2xl p-3.5 transition-all duration-200 overflow-hidden shadow-md">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-amber-400 to-orange-500"></div>
+                        <div class="flex items-start gap-3 pl-1.5">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-400/20 text-amber-300 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">⚡</div>
+                            <div>
+                                <h3 class="text-white font-bold text-sm leading-tight mb-1">អាគុយថាមពល</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed">ប្រមូលអាគុយតាមផ្លូវ ដើម្បីទទួលបាន <strong class="text-cyan-300">+10 ពិន្ទុ</strong> បន្ថែម។</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group relative bg-slate-800/55 hover:bg-slate-800/80 border border-slate-700/80 hover:border-indigo-400/50 rounded-2xl p-3.5 transition-all duration-200 overflow-hidden shadow-md">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-indigo-400 to-purple-500"></div>
+                        <div class="flex items-start gap-3 pl-1.5">
+                            <div class="w-10 h-10 rounded-xl bg-indigo-500/15 border border-indigo-400/20 text-indigo-300 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">🛡️</div>
+                            <div>
+                                <h3 class="text-white font-bold text-sm leading-tight mb-1">ខែលការពារ BRAVO</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed">ការពាររ៉ូបូត <strong class="text-indigo-300">អមតៈ ៥ វិនាទី</strong> មិនខ្លាចឡាស៊ែរក្រហម។</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ផ្នែកកណ្តាល៖ រ៉ូបូតពណ៌សឈរយ៉ាងសង្ហា ស្វាគមន៍អ្នកលេង និងបង្ហាញថាមពល -->
+                <div class="lg:col-span-4 order-1 lg:order-2 flex justify-center">
+                    <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center">
+                        <!-- Ambient Backlight -->
+                        <div class="absolute inset-6 rounded-full bg-cyan-500/20 blur-3xl animate-pulse pointer-events-none"></div>
+
+                        <!-- Floating Greeting Pill -->
+                        <div class="absolute top-1 -right-2 sm:right-0 z-20 bg-slate-900/90 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-[11px] font-bold px-3 py-1.5 rounded-2xl rounded-bl-sm shadow-lg shadow-cyan-500/15 animate-bounce" style="animation-duration: 3s;">
+                            សួស្តី! តោះលេងជាមួយខ្ញុំ ⚡
+                        </div>
+
+                        <!-- Full-Body Articulated White Robot SVG -->
+                        <svg class="w-full h-full relative z-10 drop-shadow-[0_14px_26px_rgba(6,182,212,0.35)]" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="whiteArmor" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#ffffff" />
+                                    <stop offset="55%" stop-color="#e2e8f0" />
+                                    <stop offset="100%" stop-color="#94a3b8" />
+                                </linearGradient>
+                                <linearGradient id="darkJoint" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#475569" />
+                                    <stop offset="100%" stop-color="#0f172a" />
+                                </linearGradient>
+                                <linearGradient id="cyanGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#67e8f9" />
+                                    <stop offset="100%" stop-color="#0284c7" />
+                                </linearGradient>
+                                <radialGradient id="powerOrbGrad" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ffffff" />
+                                    <stop offset="40%" stop-color="#22d3ee" />
+                                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+                                </radialGradient>
+                                <filter id="cyanBloom" x="-40%" y="-40%" width="180%" height="180%">
+                                    <feGaussianBlur stdDeviation="3" result="blur" />
+                                    <feMerge>
+                                        <feMergeNode in="blur" />
+                                        <feMergeNode in="SourceGraphic" />
+                                    </feMerge>
+                                </filter>
+                            </defs>
+
+                            <!-- Holographic Standing Pedestal -->
+                            <ellipse cx="100" cy="202" rx="54" ry="10" fill="rgba(6,182,212,0.12)" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4" />
+                            <ellipse cx="100" cy="202" rx="38" ry="6" fill="rgba(14,165,233,0.22)" />
+
+                            <!-- Heroic Standing Legs -->
+                            <g id="hero-legs">
+                                <path d="M 80 132 L 120 132 L 114 146 L 86 146 Z" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.5" />
+                                <rect x="94" y="135" width="12" height="6" rx="2" fill="#22d3ee" filter="url(#cyanBloom)" />
+
+                                <g>
+                                    <rect x="76" y="142" width="16" height="26" rx="6" transform="rotate(6 84 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <circle cx="82" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
+                                    <circle cx="82" cy="168" r="2.2" fill="#22d3ee" />
+                                    <rect x="74" y="170" width="15" height="24" rx="5" transform="rotate(3 81 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <path d="M 67 192 L 90 192 L 92 200 C 92 202 90 203 87 203 L 68 203 C 65 203 64 201 65 198 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <rect x="68" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
+                                </g>
+
+                                <g>
+                                    <rect x="108" y="142" width="16" height="26" rx="6" transform="rotate(-6 116 142)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <circle cx="118" cy="168" r="5.5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.2" />
+                                    <circle cx="118" cy="168" r="2.2" fill="#22d3ee" />
+                                    <rect x="111" y="170" width="15" height="24" rx="5" transform="rotate(-3 119 170)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <path d="M 110 192 L 133 192 L 135 198 C 136 201 135 203 132 203 L 113 203 C 110 203 108 202 108 200 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <rect x="112" y="200" width="20" height="2.5" rx="1" fill="#22d3ee" />
+                                </g>
+                            </g>
+
+                            <!-- Upper Body -->
+                            <g class="hero-upper-body">
+                                <path d="M 68 88 L 54 78 L 58 112 L 72 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
+                                <path d="M 132 88 L 146 78 L 142 112 L 128 114 Z" fill="url(#darkJoint)" stroke="#38bdf8" stroke-width="1" opacity="0.9" />
+
+                                <!-- Left Arm: Charging Energy Orb -->
+                                <g class="hero-power-arm">
+                                    <circle cx="72" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <rect x="52" y="92" width="14" height="24" rx="6" transform="rotate(28 66 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
+                                    <circle cx="52" cy="114" r="5" fill="url(#darkJoint)" />
+                                    <rect x="34" y="95" width="13" height="24" rx="5.5" transform="rotate(-38 52 114)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
+                                    <circle cx="38" cy="98" r="5.5" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
+                                    <g class="energy-orb">
+                                        <circle cx="33" cy="82" r="15" fill="url(#powerOrbGrad)" />
+                                        <circle cx="33" cy="82" r="6.5" fill="#e0f2fe" filter="url(#cyanBloom)" />
+                                        <path d="M 35 74 L 30 82 L 34 82 L 31 90" stroke="#0284c7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                                    </g>
+                                </g>
+
+                                <!-- Right Arm: Waving -->
+                                <g class="hero-wave-arm">
+                                    <circle cx="128" cy="94" r="9" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.6" />
+                                    <rect x="128" y="80" width="24" height="13" rx="6" transform="rotate(-35 128 94)" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
+                                    <g class="hero-wave-forearm">
+                                        <circle cx="147" cy="76" r="5" fill="url(#darkJoint)" />
+                                        <rect x="142" y="48" width="12" height="26" rx="5.5" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.5" />
+                                        <rect x="146" y="56" width="3.5" height="10" rx="1.5" fill="#22d3ee" />
+                                        <path d="M 141 48 C 141 41 155 41 155 48 L 154 53 L 142 53 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.4" />
+                                        <line x1="143" y1="44" x2="141" y2="38" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
+                                        <line x1="147" y1="43" x2="147" y2="36" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
+                                        <line x1="151" y1="43" x2="152" y2="37" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
+                                        <line x1="154" y1="46" x2="158" y2="42" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
+                                    </g>
+                                </g>
+
+                                <!-- Torso -->
+                                <rect x="84" y="118" width="32" height="16" rx="5" fill="url(#darkJoint)" stroke="#0f172a" stroke-width="1.4" />
+                                <path d="M 74 84 L 126 84 L 122 122 L 78 122 Z" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
+                                <path d="M 80 90 L 120 90 L 116 116 L 84 116 Z" fill="none" stroke="#94a3b8" stroke-width="1" />
+                                <circle cx="100" cy="102" r="9.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+                                <circle cx="100" cy="102" r="5.5" fill="url(#cyanGlowGrad)" filter="url(#cyanBloom)" />
+                                <circle cx="100" cy="102" r="2.5" fill="#ffffff" />
+
+                                <!-- Neck -->
+                                <rect x="92" y="72" width="16" height="13" rx="3" fill="url(#darkJoint)" />
+                                <rect x="98" y="73" width="4" height="11" fill="#64748b" />
+
+                                <!-- Helmet -->
+                                <g class="hero-head">
+                                    <line x1="100" y1="30" x2="100" y2="18" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+                                    <circle cx="100" cy="16" r="4.5" fill="#22d3ee" filter="url(#cyanBloom)" />
+                                    <circle cx="100" cy="16" r="2" fill="#ffffff" />
+                                    <rect x="65" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
+                                    <rect x="127" y="47" width="8" height="16" rx="4" fill="url(#darkJoint)" stroke="#22d3ee" stroke-width="1.2" />
+                                    <rect x="72" y="29" width="56" height="46" rx="18" fill="url(#whiteArmor)" stroke="#0f172a" stroke-width="1.8" />
+                                    <rect x="82" y="33" width="36" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
+                                    <rect x="79" y="42" width="42" height="19" rx="7" fill="#020617" stroke="#334155" stroke-width="1.2" />
+                                    <ellipse cx="90" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
+                                    <ellipse cx="110" cy="51.5" rx="6.5" ry="3.2" fill="#22d3ee" filter="url(#cyanBloom)" class="robot-eye" />
+                                    <circle cx="91.5" cy="50.5" r="1.2" fill="#ffffff" />
+                                    <circle cx="111.5" cy="50.5" r="1.2" fill="#ffffff" />
+                                    <rect x="93" y="66" width="14" height="3.5" rx="1.75" fill="#22d3ee" opacity="0.85" />
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- ផ្នែកខាងស្តាំរ៉ូបូត៖ ប៊ូតុង "ចាប់ផ្តើម" ដ៏ទាក់ទាញ -->
+                <div class="lg:col-span-4 order-2 lg:order-3 flex flex-col items-center justify-center">
+                    <div class="relative group w-full max-w-[240px]">
+                        <!-- Outer Pulsing Cyber Halo -->
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500 rounded-3xl blur-lg opacity-55 group-hover:opacity-90 animate-pulse transition duration-300"></div>
+
+                        <button onclick="startGame()"
+                            class="relative w-full py-5 px-8 bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 rounded-3xl border border-white/25 shadow-2xl transform group-hover:-translate-y-1 group-hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-3 overflow-hidden">
+                            <!-- Shine Sweep -->
+                            <span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out"></span>
+                            <!-- Play Icon -->
+                            <span class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center shrink-0 group-hover:bg-white/30 transition-colors">
+                                <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </span>
+                            <span class="text-2xl font-extrabold text-white tracking-wide">ចាប់ផ្តើម</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
 
             <!-- ផ្លាកសញ្ញាអ្នកបង្កើតហ្គេម -->
             <div class="mt-7 px-4 py-1.5 rounded-full bg-slate-800/70 border border-slate-700/70 text-xs text-slate-400 inline-flex items-center gap-1.5">
